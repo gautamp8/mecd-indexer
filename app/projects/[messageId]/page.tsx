@@ -11,6 +11,7 @@ import { HederaProofBadge } from "@/components/shared/HederaProofBadge"
 import { useVcDocument } from "@/hooks/useVcDocument"
 import { ENTITY_TYPE_CONFIG } from "@/lib/utils/trust-chain"
 import { formatTimestamp } from "@/lib/utils/format"
+import { ProjectDeveloperBadge } from "@/components/shared/ProjectDeveloperBadge"
 
 export default function ProjectDetailPage() {
   const params = useParams<{ messageId: string }>()
@@ -38,18 +39,21 @@ export default function ProjectDetailPage() {
           )}
         </div>
 
-        <div>
-          <h2 className="text-2xl font-semibold">
-            {config?.label ?? "Project Document"}
-          </h2>
-          <p className="text-muted-foreground text-sm mt-1">
-            {vcDetail
-              ? formatTimestamp(vcDetail.item.consensusTimestamp)
-              : ""}
-          </p>
+        <div className="flex items-start justify-between">
+          <div>
+            <h2 className="text-2xl font-semibold">
+              {config?.label ?? "Project Document"}
+            </h2>
+            <p className="text-muted-foreground text-sm mt-1">
+              {vcDetail
+                ? formatTimestamp(vcDetail.item.consensusTimestamp)
+                : ""}
+            </p>
           <p className="font-mono text-xs text-muted-foreground mt-1 break-all">
             {vcId}
           </p>
+          </div>
+          <ProjectDeveloperBadge className="hidden sm:flex" />
         </div>
 
         {isLoading && (

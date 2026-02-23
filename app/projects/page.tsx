@@ -17,6 +17,7 @@ import {
 import { usePolicyVcDocuments } from "@/hooks/usePolicyVcDocuments"
 import { formatTimestamp, shortenDid } from "@/lib/utils/format"
 import { HederaProofBadge } from "@/components/shared/HederaProofBadge"
+import { ProjectDeveloperBadge } from "@/components/shared/ProjectDeveloperBadge"
 
 export default function ProjectsPage() {
   const { data: forms, isLoading: loadingForms } = usePolicyVcDocuments(
@@ -39,11 +40,14 @@ export default function ProjectsPage() {
   return (
     <DashboardLayout>
       <div className="flex flex-col gap-4 py-4 md:gap-6 md:py-6 px-4 lg:px-6">
-        <div>
-          <h2 className="text-2xl font-semibold">Projects</h2>
-          <p className="text-muted-foreground text-sm mt-1">
-            Project Design Documents and validated project VCs
-          </p>
+        <div className="flex items-start justify-between">
+          <div>
+            <h2 className="text-2xl font-semibold">Projects</h2>
+            <p className="text-muted-foreground text-sm mt-1">
+              Project Design Documents and validated project VCs
+            </p>
+          </div>
+          <ProjectDeveloperBadge className="hidden sm:flex" />
         </div>
 
         {isLoading && (

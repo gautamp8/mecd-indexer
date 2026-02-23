@@ -10,6 +10,7 @@ import { TrustChainView } from "@/components/trust-chain/TrustChainView"
 import { HederaProofBadge } from "@/components/shared/HederaProofBadge"
 import { useVcDocument } from "@/hooks/useVcDocument"
 import { formatTimestamp } from "@/lib/utils/format"
+import { ProjectDeveloperBadge } from "@/components/shared/ProjectDeveloperBadge"
 
 export default function IssuanceDetailPage() {
   const params = useParams<{ messageId: string }>()
@@ -34,17 +35,20 @@ export default function IssuanceDetailPage() {
           )}
         </div>
 
-        <div>
-          <h2 className="text-2xl font-semibold">Trust Chain</h2>
-          <p className="text-muted-foreground text-sm mt-1">
-            Verifiable audit trail from approved monitoring report through to project origin
-            {vcDetail
-              ? ` · ${formatTimestamp(vcDetail.item.consensusTimestamp)}`
-              : ""}
-          </p>
-          <p className="font-mono text-xs text-muted-foreground mt-1 break-all">
-            {vcId}
-          </p>
+        <div className="flex items-start justify-between">
+          <div>
+            <h2 className="text-2xl font-semibold">Trust Chain</h2>
+            <p className="text-muted-foreground text-sm mt-1">
+              Verifiable audit trail from approved monitoring report through to project origin
+              {vcDetail
+                ? ` · ${formatTimestamp(vcDetail.item.consensusTimestamp)}`
+                : ""}
+            </p>
+            <p className="font-mono text-xs text-muted-foreground mt-1 break-all">
+              {vcId}
+            </p>
+          </div>
+          <ProjectDeveloperBadge className="hidden sm:flex" />
         </div>
 
         {isLoading && (
