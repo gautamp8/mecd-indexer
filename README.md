@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MECD Indexer
 
-## Getting Started
+Public dashboard for the [Gold Standard MECD 431](https://globalgoals.goldstandard.org/431_ee_ics_methodology-for-metered-measured-energy-cooking-devices/) methodology — Metered & Measured Energy Cooking Devices.
 
-First, run the development server:
+This indexer provides a transparent, read-only view of carbon credit issuances from a digitized MECD methodology running on [Hedera Guardian](https://github.com/hashgraph/guardian).
+
+## Features
+
+- **Trust Chain Explorer** — Trace any issuance back to its project origin through the full Verifiable Credential chain
+- **VC-Type Renderers** — Dedicated views for monitoring reports, verification reports, projects, device MRV data, and VVB registrations
+- **Device Data Table** — Browse 3,254 metered cooking device records with search, sort, and pagination
+- **Hedera Proof Links** — Every document links to its on-chain Hedera Consensus Service message
+- **API Proxy** — Server-side auth proxy to the Guardian Indexer API (tokens never exposed to client)
+
+## Tech Stack
+
+Next.js 16 | React 19 | TanStack Query | shadcn/ui | Tailwind CSS 4 | Vitest
+
+## Setup
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # Add your Guardian Indexer API token
+npm run dev                   # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Testing
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm test        # Run all tests
+npm run test:watch  # Watch mode
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
+```
+app/              # Next.js App Router pages
+  api/proxy/      # Auth proxy to Guardian Indexer
+  dashboard/      # Overview with stats and recent issuances
+  issuances/      # Issuance list + trust chain detail
+  projects/       # Project list + detail
+components/
+  vc-views/       # Entity-type-specific VC renderers
+  trust-chain/    # Trust chain visualization
+  shared/         # Reusable components (DeviceDataTable, HederaProofBadge)
+lib/
+  api/            # API client and data fetching
+  types/          # TypeScript DTOs
+  utils/          # Formatting, Hedera URLs, trust chain logic
+```
 
-To learn more about Next.js, take a look at the following resources:
+## License
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+MIT
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built by [CarbonMarketsHQ](https://carbonmarketshq.com)
