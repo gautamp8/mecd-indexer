@@ -14,33 +14,21 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card"
-import { useAllPolicyVcs } from "@/hooks/usePolicyVcDocuments"
-import { formatTCO2e } from "@/lib/utils/format"
-import type { MonitoringReportCS } from "@/lib/types/indexer"
-
-function parseCS(doc: string): MonitoringReportCS | null {
-  try {
-    const vc = JSON.parse(doc)
-    return vc?.credentialSubject?.[0] ?? null
-  } catch {
-    return null
-  }
-}
+import { useDashboardStats } from "@/hooks/useDashboardStats"
 
 export function SectionCards() {
-  const { data: approvedReports, isLoading: loadingAR } = useAllPolicyVcs("approved_report")
-  const { data: projects, isLoading: loadingProj } = useAllPolicyVcs("approved_project")
-  const { data: mrvReports, isLoading: loadingMRV } = useAllPolicyVcs("daily_mrv_report")
+  const {
+    issuanceCount,
+    projectCount,
+    totalERy,
+    totalDevices,
+    isLoading,
+  } = useDashboardStats()
 
-  const isLoading = loadingAR || loadingProj || loadingMRV
-
-  const issuanceCount = approvedReports?.length ?? 0
-  const projectCount = projects?.length ?? 0
-  const deviceCount = mrvReports?.length ?? 0
-
-  // tCO2e: fetch detail would be needed; use item count as proxy for now
-  // We'll show loading until ready
   const loadingEl = <IconLoader className="size-4 animate-spin text-muted-foreground" />
+
+  const formatERy = (val: number) =>
+    val.toLocaleString("en-US", { maximumFractionDigits: 2 })
 
   return (
     <div className="*:data-[slot=card]:from-primary/5 *:data-[slot=card]:to-card dark:*:data-[slot=card]:bg-card grid grid-cols-1 gap-4 px-4 *:data-[slot=card]:bg-gradient-to-t *:data-[slot=card]:shadow-xs lg:px-6 @xl/main:grid-cols-2 @5xl/main:grid-cols-4">
@@ -55,7 +43,7 @@ export function SectionCards() {
           </CardTitle>
         </CardHeader>
         <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="text-muted-foreground">Approved monitoring reports</div>
+          <div className="text-muted-foreground">Approved monitoring reports on Hedera</div>
         </CardFooter>
       </Card>
 
@@ -63,14 +51,14 @@ export function SectionCards() {
         <CardHeader>
           <CardDescription className="flex items-center gap-1.5">
             <IconLeaf className="size-4 text-green-600" />
-            Estimated tCO₂e
+            Emission Reductions
           </CardDescription>
           <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            {isLoading ? loadingEl : "See Issuances"}
+            {isLoading ? loadingEl : totalERy !== null ? formatERy(totalERy) : "—"}
           </CardTitle>
         </CardHeader>
         <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="text-muted-foreground">Click an issuance for ER_y details</div>
+          <div className="text-muted-foreground">Total tCO₂e from verified issuances</div>
         </CardFooter>
       </Card>
 
@@ -93,14 +81,14 @@ export function SectionCards() {
         <CardHeader>
           <CardDescription className="flex items-center gap-1.5">
             <IconDevices className="size-4" />
-            MRV Batches
+            Monitored Devices
           </CardDescription>
           <CardTitle className="text-2xl font-semibold tabular-nums @[250px]/card:text-3xl">
-            {isLoading ? loadingEl : deviceCount}
+            {isLoading ? loadingEl : totalDevices !== null ? totalDevices.toLocaleString() : "—"}
           </CardTitle>
         </CardHeader>
         <CardFooter className="flex-col items-start gap-1.5 text-sm">
-          <div className="text-muted-foreground">Daily MRV report aggregations</div>
+          <div className="text-muted-foreground">Cooking devices with metered energy data</div>
         </CardFooter>
       </Card>
     </div>

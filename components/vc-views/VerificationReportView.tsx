@@ -38,7 +38,7 @@ export function VerificationReportView({ cs, rawDocuments }: VerificationReportV
         <span className="text-sm leading-relaxed">{conclusion.length > 200 ? `${conclusion.slice(0, 200)}…` : conclusion}</span>
       ) : "—",
     },
-    { label: "ER Verified (tCO₂e)", value: ER_y !== undefined ? formatTCO2e(ER_y) : "—" },
+    { label: "Verified Emission Reductions (tCO₂e)", value: ER_y !== undefined ? formatTCO2e(ER_y) : "—" },
   ]
 
   const ghgFields = [

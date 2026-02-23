@@ -57,14 +57,14 @@ export function ProjectView({ cs, entityType, rawDocuments }: ProjectViewProps) 
     { label: "Project Technology", value: projectTech ?? "—" },
     { label: "Crediting Period Start", value: creditingFrom ?? "—" },
     { label: "Crediting Period End", value: creditingTo ?? "—" },
-    { label: "ER_y (Projected)", value: ER_y !== undefined ? formatTCO2e(ER_y) : "—" },
+    { label: "Projected Emission Reductions", value: ER_y !== undefined ? formatTCO2e(ER_y) : "—" },
   ]
 
   const emissionFields = [
-    { label: "Baseline Emissions (BE_y)", value: BE_y !== undefined ? formatTCO2e(BE_y as number) : "—" },
-    { label: "Project Emissions (PE_y)", value: PE_y !== undefined ? formatTCO2e(PE_y as number) : "—" },
-    { label: "Leakage (LE_y)", value: LE_y !== undefined ? formatTCO2e(LE_y as number) : "—" },
-    { label: "EFb Input", value: EFb_input !== undefined ? String(EFb_input) : "—" },
+    { label: "Baseline Emissions", value: BE_y !== undefined ? formatTCO2e(BE_y as number) : "—" },
+    { label: "Project Emissions", value: PE_y !== undefined ? formatTCO2e(PE_y as number) : "—" },
+    { label: "Leakage Emissions", value: LE_y !== undefined ? formatTCO2e(LE_y as number) : "—" },
+    { label: "Baseline Emission Factor", value: EFb_input !== undefined ? String(EFb_input) : "—" },
   ]
 
   return (

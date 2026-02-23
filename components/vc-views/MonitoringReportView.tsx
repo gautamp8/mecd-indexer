@@ -28,10 +28,10 @@ export function MonitoringReportView({ cs, rawDocuments }: MonitoringReportViewP
   const egPdY = get(cs, "case2.EGp_d_y") ?? get(cs, "project_emission_electricity.total_usage.eg_p_d_y")
 
   const emissionFields = [
-    { label: "Baseline Emissions (BE_y)", value: formatTCO2e(BE_y as number) },
-    { label: "Project Emissions (PE_y)", value: formatTCO2e(PE_y as number) },
-    { label: "Leakage (LE_y)", value: formatTCO2e(LE_y as number) },
-    { label: "Emission Reduction (ER_y)", value: formatTCO2e(ER_y as number) },
+    { label: "Baseline Emissions", value: formatTCO2e(BE_y as number) },
+    { label: "Project Emissions", value: formatTCO2e(PE_y as number) },
+    { label: "Leakage Emissions", value: formatTCO2e(LE_y as number) },
+    { label: "Emission Reductions", value: formatTCO2e(ER_y as number) },
   ]
 
   const detailFields = [
@@ -39,7 +39,7 @@ export function MonitoringReportView({ cs, rawDocuments }: MonitoringReportViewP
     { label: "Project Technology", value: projectTech ?? "—" },
     { label: "Project Fuel", value: projectFuel ?? "—" },
     { label: "Devices", value: numDevices != null ? String(numDevices) : "—" },
-    { label: "Total Energy (EGp_d_y)", value: egPdY != null ? `${Number(egPdY).toLocaleString("en-US", { maximumFractionDigits: 2 })} kWh` : "—" },
+    { label: "Total Energy Consumed", value: egPdY != null ? `${Number(egPdY).toLocaleString("en-US", { maximumFractionDigits: 2 })} kWh` : "—" },
   ]
 
   return (
@@ -53,7 +53,7 @@ export function MonitoringReportView({ cs, rawDocuments }: MonitoringReportViewP
       <TabsContent value="overview" className="pt-4 space-y-4">
         {/* ER_y hero stat */}
         <div className="rounded-xl border bg-gradient-to-b from-primary/5 to-card p-6 text-center">
-          <p className="text-sm text-muted-foreground">Emission Reduction (ER_y)</p>
+          <p className="text-sm text-muted-foreground">Emission Reductions</p>
           <p className="text-4xl font-bold tabular-nums mt-1">
             {ER_y !== undefined ? Number(ER_y).toLocaleString("en-US", { maximumFractionDigits: 2 }) : "—"}
           </p>
