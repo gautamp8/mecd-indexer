@@ -2,11 +2,36 @@
 
 import * as React from "react"
 import { useTheme } from "next-themes"
-import { IconBrandGithub, IconMoon, IconSun } from "@tabler/icons-react"
+import {
+  IconBrandGithub,
+  IconChevronDown,
+  IconMoon,
+  IconSun,
+} from "@tabler/icons-react"
 
 import { Button } from "@/components/ui/button"
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuRadioGroup,
+  DropdownMenuRadioItem,
+  DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu"
 import { Separator } from "@/components/ui/separator"
 import { SidebarTrigger } from "@/components/ui/sidebar"
+
+const NETWORKS = {
+  testnet: {
+    label: "Testnet",
+    topicUrl: "https://hashscan.io/testnet/topic/1767599197.624837133",
+  },
+  mainnet: {
+    label: "Mainnet",
+    topicUrl: "",
+  },
+} as const
+
+type NetworkId = keyof typeof NETWORKS
 
 function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme()
@@ -30,6 +55,41 @@ function ThemeToggle() {
   )
 }
 
+function NetworkSelector() {
+  const [network, setNetwork] = React.useState<NetworkId>("testnet")
+
+  function handleChange(value: string) {
+    const id = value as NetworkId
+    setNetwork(id)
+    const url = NETWORKS[id].topicUrl
+    if (url) {
+      window.open(url, "_blank", "noopener,noreferrer")
+    }
+  }
+
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="outline" size="sm" className="hidden sm:flex gap-1.5">
+          <span className="inline-flex size-2 rounded-full bg-primary" />
+          Hedera {NETWORKS[network].label}
+          <IconChevronDown className="size-3.5 opacity-50" />
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent align="end">
+        <DropdownMenuRadioGroup value={network} onValueChange={handleChange}>
+          <DropdownMenuRadioItem value="testnet">
+            Testnet
+          </DropdownMenuRadioItem>
+          <DropdownMenuRadioItem value="mainnet" disabled>
+            Mainnet (coming soon)
+          </DropdownMenuRadioItem>
+        </DropdownMenuRadioGroup>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  )
+}
+
 export function SiteHeader() {
   return (
     <header className="flex h-(--header-height) shrink-0 items-center gap-2 border-b transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-(--header-height)">
@@ -48,16 +108,7 @@ export function SiteHeader() {
           </p>
         </div>
         <div className="ml-auto flex items-center gap-1">
-          <Button variant="ghost" asChild size="sm" className="hidden sm:flex">
-            <a
-              href="https://hashscan.io/testnet/topic/1767599197.624837133"
-              rel="noopener noreferrer"
-              target="_blank"
-              className="dark:text-foreground"
-            >
-              Hedera Testnet
-            </a>
-          </Button>
+          <NetworkSelector />
           <ThemeToggle />
           <Button variant="ghost" size="icon" asChild className="h-8 w-8">
             <a

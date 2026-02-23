@@ -7,8 +7,7 @@ import {
   IconChartBar,
   IconDashboard,
   IconExternalLink,
-  IconFlame,
-  IconHelp,
+  IconMail,
   IconList,
   IconSearch,
   IconServer,
@@ -51,7 +50,7 @@ const data = {
       url: `https://hashscan.io/testnet/topic/1767599197.624837133`,
       icon: IconExternalLink,
     },
-    { title: "Help", url: "#", icon: IconHelp },
+    { title: "Contact", url: "mailto:gautam@carbonmarketshq.com", icon: IconMail },
   ],
 }
 
@@ -59,6 +58,10 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
   const { resolvedTheme } = useTheme()
   const [mounted, setMounted] = React.useState(false)
   React.useEffect(() => setMounted(true), [])
+
+  const logo = mounted && resolvedTheme === "dark"
+    ? "/logo-dark.png"
+    : "/logo-light.png"
 
   const cmhqLogo = mounted && resolvedTheme === "dark"
     ? "/cmhq-logo-dark.png"
@@ -74,7 +77,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
               className="data-[slot=sidebar-menu-button]:!p-1.5"
             >
               <a href="/dashboard">
-                <IconFlame className="!size-5 text-orange-500" />
+                <Image src={logo} alt="MECD" width={20} height={20} className="!size-5" />
                 <span className="text-base font-semibold">MECD Indexer</span>
               </a>
             </SidebarMenuButton>

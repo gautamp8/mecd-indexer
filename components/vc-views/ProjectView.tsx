@@ -15,6 +15,20 @@ function get(obj: Record<string, unknown>, path: string): unknown {
   return path.split(".").reduce<unknown>((o, k) => (o as Record<string, unknown>)?.[k], obj)
 }
 
+function fmt(val: unknown, unit?: string): string {
+  if (val === undefined || val === null) return "—"
+  const n = Number(val)
+  if (isNaN(n)) return String(val)
+  const s = n.toLocaleString("en-US", { maximumFractionDigits: 4 })
+  return unit ? `${s} ${unit}` : s
+}
+
+interface Assumption {
+  label: string
+  value: string
+  description: string
+}
+
 export function ProjectView({ cs, entityType, rawDocuments }: ProjectViewProps) {
   const status = entityType === "approved_project" ? "Validated" : "Draft"
 
@@ -31,6 +45,12 @@ export function ProjectView({ cs, entityType, rawDocuments }: ProjectViewProps) 
   const EFb_input = get(cs, "case2.EFb_input") ?? get(cs, "case1.EFb_input")
   const projectTech = get(cs, "baseline_emission_tech.project_technology") as string | undefined
   const description = get(cs, "project_details.field7") as string | undefined
+
+  // Additional methodology parameters
+  const fNRB = get(cs, "case2.fNRB") ?? get(cs, "case1.fNRB") ?? get(cs, "fNRB")
+  const NCVb = get(cs, "case2.NCV_b") ?? get(cs, "case1.NCV_b") ?? get(cs, "NCV_b")
+  const EF_CO2 = get(cs, "case2.EF_CO2") ?? get(cs, "case1.EF_CO2") ?? get(cs, "EF_CO2")
+  const leakageRate = get(cs, "leakage_emission.leakage_rate") ?? get(cs, "leakage_rate")
 
   const keyFields = [
     { label: "Project Name", value: projectName ?? "—" },
@@ -67,11 +87,61 @@ export function ProjectView({ cs, entityType, rawDocuments }: ProjectViewProps) 
     { label: "Baseline Emission Factor", value: EFb_input !== undefined ? String(EFb_input) : "—" },
   ]
 
+  const assumptions: Assumption[] = [
+    {
+      label: "Baseline Emission Factor (EFb)",
+      value: fmt(EFb_input, "tCO₂/TJ"),
+      description: "CO₂ emission factor for the baseline cooking fuel. Represents the amount of greenhouse gas emitted per unit of energy from traditional biomass fuels.",
+    },
+    {
+      label: "Fraction of Non-Renewable Biomass (fNRB)",
+      value: fmt(fNRB),
+      description: "The share of biomass fuel harvested in a non-renewable manner. A higher fNRB means more of the traditional fuel use contributes to net CO₂ emissions, since renewably harvested biomass is considered carbon-neutral.",
+    },
+    {
+      label: "Projected Leakage Emissions",
+      value: formatTCO2e(LE_y as number),
+      description: "Indirect emissions caused outside the project boundary as a result of the project activity — for example, displaced use of traditional fuels in other areas.",
+    },
+    {
+      label: "Net Calorific Value (NCVb)",
+      value: fmt(NCVb, "TJ/kt"),
+      description: "Energy content of the baseline fuel per unit mass. Used to convert fuel consumption into energy terms for emission calculations.",
+    },
+    {
+      label: "CO₂ Emission Factor of Fuel (EF_CO2)",
+      value: fmt(EF_CO2, "tCO₂/TJ"),
+      description: "IPCC default emission factor for the CO₂ content of the baseline fuel type.",
+    },
+    {
+      label: "Leakage Rate",
+      value: fmt(leakageRate, "%"),
+      description: "Percentage of emission reductions estimated to be offset by leakage effects.",
+    },
+    {
+      label: "Calculation Case",
+      value: caseType ?? "—",
+      description: caseType?.includes("2")
+        ? "CASE 2 uses metered energy data from EPC (Electric Pressure Cooker) devices with specific energy consumption per person to determine baseline and project emissions."
+        : "Determines how baseline and project emissions are calculated under the MECD methodology.",
+    },
+    {
+      label: "Project Technology",
+      value: projectTech ?? "—",
+      description: "The type of cooking technology being deployed to replace traditional biomass cooking. This determines project emission factors and energy efficiency assumptions.",
+    },
+  ]
+
+  const shownAssumptions = assumptions.filter(
+    (a) => a.value !== "—" || a.label === "Projected Leakage Emissions" || a.label === "Calculation Case"
+  )
+
   return (
     <Tabs defaultValue="key">
       <TabsList>
         <TabsTrigger value="key">Key Info</TabsTrigger>
         <TabsTrigger value="emissions">Emission Params</TabsTrigger>
+        <TabsTrigger value="assumptions">Key Assumptions</TabsTrigger>
         {description && <TabsTrigger value="description">Description</TabsTrigger>}
         {rawDocuments && <TabsTrigger value="raw">Raw VC</TabsTrigger>}
       </TabsList>
@@ -82,6 +152,23 @@ export function ProjectView({ cs, entityType, rawDocuments }: ProjectViewProps) 
 
       <TabsContent value="emissions" className="pt-4">
         <FieldGrid fields={emissionFields} cols={2} />
+      </TabsContent>
+
+      <TabsContent value="assumptions" className="pt-4 space-y-3">
+        <p className="text-sm text-muted-foreground mb-2">
+          Key parameters and assumptions from the Project Design Document. These values are defined by the Gold Standard MECD 431 methodology and validated by the VVB before the crediting period begins.
+        </p>
+        <div className="space-y-3">
+          {shownAssumptions.map((a) => (
+            <div key={a.label} className="rounded-lg border p-3">
+              <div className="flex items-baseline justify-between gap-4">
+                <span className="text-sm font-medium">{a.label}</span>
+                <span className="text-sm font-semibold tabular-nums whitespace-nowrap">{a.value}</span>
+              </div>
+              <p className="text-xs text-muted-foreground mt-1 leading-relaxed">{a.description}</p>
+            </div>
+          ))}
+        </div>
       </TabsContent>
 
       {description && (
