@@ -1,6 +1,34 @@
+"use client"
+
+import * as React from "react"
+import { useTheme } from "next-themes"
+import { IconBrandGithub, IconMoon, IconSun } from "@tabler/icons-react"
+
 import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { SidebarTrigger } from "@/components/ui/sidebar"
+
+function ThemeToggle() {
+  const { resolvedTheme, setTheme } = useTheme()
+  const [mounted, setMounted] = React.useState(false)
+  React.useEffect(() => setMounted(true), [])
+
+  return (
+    <Button
+      variant="ghost"
+      size="icon"
+      className="h-8 w-8"
+      onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
+      aria-label="Toggle theme"
+    >
+      {mounted && resolvedTheme === "dark" ? (
+        <IconSun className="size-4" />
+      ) : (
+        <IconMoon className="size-4" />
+      )}
+    </Button>
+  )
+}
 
 export function SiteHeader() {
   return (
@@ -11,8 +39,15 @@ export function SiteHeader() {
           orientation="vertical"
           className="mx-2 data-[orientation=vertical]:h-4"
         />
-        <h1 className="text-base font-medium">MECD Carbon Credits</h1>
-        <div className="ml-auto flex items-center gap-2">
+        <div className="flex flex-col">
+          <h1 className="text-base font-medium leading-tight">
+            Methodology for Metered & Measured Energy Cooking Devices
+          </h1>
+          <p className="text-xs text-muted-foreground hidden sm:block">
+            Gold Standard MECD 431 v1.2 — ICVCM CCP-approved methodology
+          </p>
+        </div>
+        <div className="ml-auto flex items-center gap-1">
           <Button variant="ghost" asChild size="sm" className="hidden sm:flex">
             <a
               href="https://hashscan.io/testnet/topic/1767599197.624837133"
@@ -21,6 +56,17 @@ export function SiteHeader() {
               className="dark:text-foreground"
             >
               Hedera Testnet
+            </a>
+          </Button>
+          <ThemeToggle />
+          <Button variant="ghost" size="icon" asChild className="h-8 w-8">
+            <a
+              href="https://github.com/CarbonMarketsHQ/mecd-indexer"
+              rel="noopener noreferrer"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <IconBrandGithub className="size-4" />
             </a>
           </Button>
         </div>
