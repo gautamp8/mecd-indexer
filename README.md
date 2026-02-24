@@ -4,6 +4,29 @@ Public dashboard for the [Gold Standard MECD 431](https://globalgoals.goldstanda
 
 This indexer provides a transparent, read-only view of carbon credit issuances from a digitized MECD methodology running on [Hedera Guardian](https://github.com/hashgraph/guardian).
 
+## Screenshots
+
+### Dashboard
+![Dashboard](public/screenshots/dashboard.png)
+
+### Issuances
+![Issuances](public/screenshots/issuances.png)
+
+### Projects
+![Projects](public/screenshots/projects.png)
+
+### Trust Chain
+![Trust Chain](public/screenshots/trust-chain.png)
+
+### Monitoring Report
+![Monitoring Report](public/screenshots/monitoring-report.png)
+
+### Device ID Search
+![Device ID Search](public/screenshots/device-search.png)
+
+### Verify Document
+![Verify](public/screenshots/verify.png)
+
 ## Features
 
 - **Trust Chain Explorer** — Trace any issuance back to its project origin through the full Verifiable Credential chain
