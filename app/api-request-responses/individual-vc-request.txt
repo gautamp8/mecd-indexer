@@ -1,0 +1,13 @@
+curl 'https://indexer.guardianservice.app/api/v1/testnet/entities/vc-documents/1767601105.625149000' \
+  -H 'accept: application/json, text/plain, */*' \
+  -H 'accept-language: en-US,en;q=0.9' \
+  -H 'authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY2NjdjNDcyMTc1ODI4YmNjMWQ0OWJhNCIsIm5hbWUiOiJWZXJyYSBVc2VyIiwiaG9zdCI6ImluZGV4ZXIuZ3VhcmRpYW5zZXJ2aWNlLmFwcCIsImlhdCI6MTc3MDg5NjUxOCwiZXhwIjoxNzcyMTA2MTE4LCJpc3MiOiJNR1MifQ.__Ce7pCaLBeNjDW5PTPlr-8SijsHQO4S9ncz5RGcD5o' \
+  -H 'priority: u=1, i' \
+  -H 'referer: https://indexer.guardianservice.app/vc-documents/1767601105.625149000' \
+  -H 'sec-ch-ua: "Not(A:Brand";v="8", "Chromium";v="144", "Google Chrome";v="144"' \
+  -H 'sec-ch-ua-mobile: ?0' \
+  -H 'sec-ch-ua-platform: "macOS"' \
+  -H 'sec-fetch-dest: empty' \
+  -H 'sec-fetch-mode: cors' \
+  -H 'sec-fetch-site: same-origin' \
+  -H 'user-agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36'

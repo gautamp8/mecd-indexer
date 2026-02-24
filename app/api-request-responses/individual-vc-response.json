@@ -1,0 +1,1128 @@
+{
+    "id": "1767601105.625149000",
+    "uuid": "5a657170-336e-4505-95ca-0023c39e07df",
+    "item": {
+        "lastUpdate": 1768336734349,
+        "topicId": "0.0.7561138",
+        "consensusTimestamp": "1767601105.625149000",
+        "owner": "0.0.6171061",
+        "uuid": "5a657170-336e-4505-95ca-0023c39e07df",
+        "status": "ISSUE",
+        "type": "VC-Document",
+        "action": "create-vc-document",
+        "lang": "en-US",
+        "responseType": "str",
+        "options": {
+            "issuer": "did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842",
+            "relationships": [
+                "1767599430.841141131"
+            ],
+            "documentStatus": "NEW",
+            "encodedData": false,
+            "tag": "save_verification_report_hedera",
+            "startMessage": null,
+            "entityType": "verification_report",
+            "option": {
+                "status": "Submitted"
+            }
+        },
+        "analytics": {
+            "textSearch": "0.0.7561138|0.0.6171061|1767601105.625149000|5a657170-336e-4505-95ca-0023c39e07df|ISSUE|VC-Document|en-US||did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842|NEW|save_verification_report_hedera|verification_report|1767599197.624837133|11817|[object Object]|The implemented VPA “Electric Cooking Program in Bangladesh by ATEC – VPA02” under the PoA “Electric Cooking Program by ATEC”, developed by ATEC Australia-International Pty Ltd (ATEC), aims to replace the use of highly polluting non-renewable and fossil fuels used for cooking by households in target areas. This is achieved through distribution and installation of PAYGO-enabled ATEC eCook induction cookstoves with GSM + IoT functionality to record stove location and electricity consumption. The project was implemented in Bangladesh with ~3,254 eCook units distributed during 2022–2024, generating emission reductions during partial verification period of 270 days (12/01/2023–27/08/2024), estimated at 1,667 tCO2e.|Verification conducted under Gold Standard DMRV Pilot Programme (v0.1) to independently assess emission reductions generated through digitally monitored Electric Cooking Program in Bangladesh (VPA02). Scope covered DMRV system architecture, data integrity, and algorithm accuracy in Guardian platform, including evaluation of IoT devices and GSM transmission, cloud storage synchronization, coded calculation logic alignment with methodology equations/parameters, data completeness/outlier/duplication checks, validation of constants (fNRB, grid EF, stove efficiency), and review of data management/privacy/QA procedures. No physical site visit was undertaken; verification performed remotely with full digital access. Physical inspection planned during next full verification cycle.|Verification was based on review of registered PoA-DD, VPA-DD and monitoring plan, MR + MR schema, GS4GG Principles & Requirements v2.1, DMRV Programme VVB Requirements v0.1 and pilot requirements. Activities included desk-based review of DMRV architecture, documentation and data-flow, algorithm and code review with input-output tests, data integrity checks (duplicates, timestamps, outlier flagging), assessment of data storage/security, cross-verification of sample device consumption data vs Guardian outputs, review of access control/encryption/storage protocols, interviews with CME digital monitoring team, implementers and a recorded household user interview, and review of training/grievance handling procedures.|Based on verification of “Electric Cooking Program in Bangladesh by ATEC – VPA02” under PoA “Electric Cooking Program by ATEC” for monitoring period 12/01/2023–27/08/2024, Earthood confirms compliance with GS4GG requirements and DMRV Pilot Programme v0.1. Emission reductions determined per approved methodology “Methodology for Metered & Measured Energy Cooking Devices, Version 1.1”. Partial verification focused on digital monitoring parameters; remaining monitoring plan elements will be verified in full verification stage. Verified emission reductions achieved during this period amount to 1,667 tCO2e submitted for issuance.|Rahul Dev Gautam (Team Leader, Technical Area Expert TA 3.1 Energy Efficiency, GS approved auditor); Treeshali Sharma (Digital Systems Specialist); Ananya Mishra (Sensor Technology Specialist).|Technical Reviewer: Sushant Vashisht (approved Technical Area Expert TA 3.1). Approver: Dr. Kaviraj Singh (Executive Director & CEO).|Rahul Dev Gautam served as Team Leader and TA Expert (TA 3.1 Energy Efficiency) with 2+ years in carbon auditing/mitigation; B.Tech Civil + M.Tech Environmental; CQI & IRCA ISO14001 Lead Auditor; experience across India/Africa/SE Asia. Treeshali Sharma served as Digital Systems Specialist with 1+ year experience in monitoring systems, QA/QC checks and digital MR logic. Ananya Mishra served as Sensor Technology Specialist with 2+ years experience in climate-related technical assessments, monitoring systems, M.Tech Soil and Water Engineering, sensor/IoT training, and review of sensor-based monitoring/data integrity.|Verification performed primarily as desk-based digital assessment of documentation and datasets through Guardian digital monitoring system and supplementary records. Conducted using protocols/checklists aligned to DMRV pilot requirements. Focused on completeness, traceability, consistency and independent data-trace checks to confirm integrity and alignment with applied methodology.|No physical site visit was undertaken for this partial verification. Physical inspection will be conducted during next full verification cycle (per DMRV VVB Requirements section 3.1.1).|Verification was carried out remotely via digital access to system data, documentation, recorded evidence, and remote interviews (CME digital monitoring team, implementers, recorded end-user interview).|Sampling focused on representative device-level records for cross-verification of consumption data vs Guardian outputs; checks for duplicates, timestamps, outliers; reviewed monitored parameter logic and selected modules of the calculation schema. Sampling also covered interviews and review of grievance/training records.|General verification assessment covered alignment of implementation with registered PoA-DD and VPA-DD, conformity of operational practices (IoT deployment, data transmission, reporting in Guardian), and review that data/parameters and ER calculations in MR schema are complete, consistent and methodologically correct.|Key project information reviewed for consistency between MR, schema, registered documentation and applied methodology; checked monitoring period, methodology version, sectoral scope, applied requirements, and completeness of key table fields.|Assessment reviewed project description and operation: PAYGO induction stoves deployed to target households in Bangladesh, digitally metered with IoT/GSM reporting, integrated into Guardian monitoring platform with algorithmic ER calculation consistent with methodology MECD v1.1.|GS-raised FARs for digital monitoring tools were addressed: FAR1 digital infrastructure emissions accounting; FAR2 data security protocols and compliance. Status tracking included open/closure steps and commitments to update MR schema.|No major post design changes indicated beyond parameter/schema updates and corrections requested through FAR/CL responses.|Monitoring system based on ATEC IoT-enabled stoves transmitting consumption/location data via GSM to cloud database; synchronized to Guardian platform; QA/QC and outlier flagging; secure data storage and access control; grievance and training procedures reviewed. Sampling plan relied on digital data review, representative cross-checks, and remote interviews for partial verification.|Verification report prepared by verification team is reviewed by independent technical review team to confirm compliance with Earthood internal procedures and GS4GG requirements. Technical review team independent of verification team and collectively competent for relevant technical area/sectoral scope. Additional findings may be identified and must be resolved before issuance request.|Verification approach based on risk understanding of digital monitoring, data processing and reporting of ERs and controls ensuring accuracy/completeness/reliability. Earthood planned/performed verification to provide reasonable assurance MR and schema are free from material misstatement. Verification confirmed VPA implemented per VPA-DD; operation conforms to PoA-DD/VPA-DD; digital monitoring/reporting via Guardian aligns with registered documents; MR parameters/calculations complete and methodologically correct.|01/12/2023 – 27/08/2024|1973|306|1667|tCO2e/VERs|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26|ATEC,AWS,CME,DMRV,ER,EC2,RDS,RCP,GS,MR,MRV,PAYGO,PD,PoA,QA/QC,S3,SDG,VPA,VVB,GS4GG,GPS,fNRB,NCV,EF,TDL,TPDDTEC|ATEC Australia–International Pty Ltd,Amazon Web Services,Coordinating/Managing Entity,Digital Monitoring, Reporting and Verification,Emission Reductions,Elastic Compute Cloud (AWS),Relational Database Service,Registered Crediting Period,Gold Standard,Monitoring Report,Monitoring, Reporting and Verification,Pay-As-You-Go,Project Developer,Programme of Activities,Quality Assurance and Quality Control,Simple Storage Service (AWS),Sustainable Development Goal,Voluntary Project Activity,Validation and Verification Body,Gold Standard for the Global Goals,Global Positioning System,Fraction of Non-Renewable Biomass,Net Calorific Value,Emission Factor,Technical Distribution Losses,Reduced Emissions from Cooking and Heating – Technologies and Practices to Displace Decentralized Thermal Energy Consumption|Rahul Dev Gautam,Ananya Mishra,Akkas Aki,Treeshali Sharma,Sushant Vashisht|B.Tech in Civil Engineering; M.Tech in Environmental Engineering,M.Tech Soil and Water Engineering,MBA in Sustainable Development and Management,B.Tech,M.Sc. Environmental Science and Technology|1+ year,2+ Years,14+ years,1+ Years,2+ years|Civil Engineering,Agriculture and Climate Modeling,Sustainable Development and Management,Computer Science and Engineering,Environment science and technology|Team Leader YES (VM Only); Validator YES (VM only); Verifier YES (VM only); Local expert YES (India); Financial Expert NO; Technical Reviewer NO,Validator YES; Verifier YES; Local expert YES (India),Local expert YES (Bangladesh),Digital Systems Specialist,Technical Reviewer; TA Expert (TA 3.1)|Shifali Guleria,Shifali Guleria,Shifali Guleria,Shifali Guleria,Shifali Guleria|05/07/2024,05/07/2024,05/07/2024,05/05/2023,05/05/2023|Deepika Mahala,Deepika Mahala,Deepika Mahala,Deepika Mahala,Deepika Mahala|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41|Gold Standard,Gold Standard,Gold Standard,Project Developer,Project Developer,Gold Standard,Gold Standard,Project Developer,Gold Standard,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Govt of Bangladesh,Project Developer,Angaza,Project Developer,Project Developer,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,CDM,CDM,Project Developer,Project Developer,Project Developer,Earthood,Earthood,Project Developer,KBS Certification,Project Developer,IPCC,Bangladesh Power division,Gold Standard,Earthood,Project Developer|Principles and Requirements,DMRV-Programme-DMRV-Requirements-pilot-v0.1,Methodology for Metered & Measured Energy Cooking Devices, Version 1.1,PoA GS11815 Electric Cooking Program by ATEC,GS11817 - Electric Cooking Program in Bangladesh by ATEC-VPA02,DMRV-Programme-DMRV-Procedure-pilot-v0.1,DMRV Validation & verification body requirements,1. Monitoring Report - Version 1, 10/12/2025; 2. MR Schema Managed Guardian Service - Version 2 (Dated: 30/11/2025),DMRV-Programme-DMRV-Requirements-pilot-v0.1,End-User Recorded Interview,Screen recording of End users Ecook app,Grievance Records - Digital trail,Formula linked definitions documentation: https://docs.hedera.com/guardian/guardian/standard-registry/policies/formula-linked-definitions,Ecook data sequence,Workflow Diagram: IoT authentication workflow diagram.png,Azure emission data: Email screenshot on Azure’s emissions data,Personal Data Protection Ordinance, 2025: 2025-05-13-06-35-1c64a2d41ea656769ddd832a36b74f0e.pdf,ATEC Policies: Privacy and Confidentiality Policy; Customer Data Protection Policy; HR Policy and Procedures Manual,GSM Coprocessor data,Data on eCook Services and AWS Infrastructure,Product Specifications Document,Remote Interviews (14/10/2025) and System demonstration call (30/09/2025),Training Records,Electricity Consumption records,Bangladesh distribution and sales record,Carbon waiver forms,CDM TOOL 30: Calculation of the fraction of non-renewable biomass (Version 4),CDM TOOL 05: Baseline, project and/or leakage emissions from electricity consumption and monitoring of electricity generation (Version 03.0),Guardian Algorithm Code Reference Sheet,Bench test report from development phase,Guardian architecture,Python Script to identify the Outliers,GitHub repository: https://github.com/gautamp8/guardian,Outlier Identifier script,VPA2 11817 Verification report MP1,VPA2 11817 Monitoring report MP1,IPCC Guidelines for National Greenhouse Gas Inventories (2006),Power Division system loss statistics (2023–24).pdf,GS4GG Validation and Verification Standard,Registry search links (GS Assurance; Verra; Puro Earth; GCC Submitted GSC Projects; ICR) - last accessed 30/11/2025,Carbon transfer agreement|/1/,/2/,/3/,/4/,/5/,/6/,/7/,/8/,/9/,/10/,/11/,/12/,/13/,/14/,/15/,/16/,/17/,/18/,/19/,/20/,/21/,/22/,/23/,/24/,/25/,/26/,/27/,/28/,/29/,/30/,/31/,/32/,/33/,/34/,/35/,/36/,/37/,/38/,/39/,/40/,|External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,Internal,Internal,External,External,External,External,External,External,Link,|Gold Standard,Gold Standard,Gold Standard,Project Developer,Project Developer,Gold Standard,Project Developer,Project Developer,Gold Standard,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,CDM,CDM,Project Developer,Project Developer,Project Developer,Earthood,Earthood,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,Gold Standard,,|FAR 1,FAR 2|4.4,4.4|The developer shall estimate the energy usage attributable to the use of digital monitoring and reporting infrastructure attributable to the project activity conservatively and account these emissions as project emissions to estimate net emission reductions.,The developer shall document data security protocols including user authentication and authorization frameworks and compliance with GDPR and local data protection regulations.|ATEC will quantify energy use attributable to digital monitoring/reporting infrastructure and deduct as project emissions. Components include AWS-hosted services, Guardian/Hedera blockchain usage, and device-side telemetry electronics. Method & data sources include cloud kWh from provider reports with regional grid EF; blockchain tx energy; telemetry wattage × hours × active devices; add PE_dMRV,y to project emissions and deduct from net ERs; apply conservative assumptions and maintain audit trail (AWS invoices, Hedera logs, bench tests).,ATEC implements best practices for data security: MFA enforced across tools; access rights via verification; prompt deactivation of inactive accounts; secure shared storage; AWS hosting with strict controls: IP-whitelisted SSH access, non-public databases accessed only via AWS services, SSL certificates, encrypted MQTT and data exchanges (TLS), database transaction logging for traceability, monitoring and investigation.|10/09/2025,10/09/2025|OPEN (initially),OPEN (initially)|VVB reviewed evidence (Azure emission data for Guardian service across 418 tenants ~0.75 kgCO2e/tenant/year). Approach acceptable and conservative; PD committed to maintaining audit trail and sharing AWS invoices/Hedera logs/bench tests. Initially marked OPEN pending evidence.,VVB reviewed security protocols and IoT workflow authentication diagram. Strong safeguards described; noted lack of formal GDPR certification and requested clarification. Initially marked OPEN pending final confirmation/update.|Azure emission data: Email screenshot on Azure’s emissions data.png,Workflow Diagram: IoT authentication workflow diagram.png,Methodology: 431_V1.1_EE_ICS_Methodology-for-Metered-and-Measured-Energy-Cooking-Devices.pdf|CL#01,CL ID 02|4.7,4.3|Clarifications raised in emission reduction parameter justification and leakage/schema values. (CL#01 covers items resolved/updated including SEC defaults, leakage placeholder, rural stove usage baseline value, non-CO2 factors, and TDL updates.),Project Developer requested to provide detailed technology and monitoring system description: metering system capture/transmission/storage/backup and calculation utilization; calibration & maintenance requirements of sensors; QA/QC procedures; data security measures and access controls at ATEC and Guardian platform.|PD provided MR + ER tool updates and supporting documents for CL1–CL5. Explained SEC parameters applied per methodology defaults and VPA-DD; leakage under Option 2 is 0 and schema placeholder values would be corrected; baseline stove usage value justified for rural BoP population; non-CO2 factors issue resolved by applying conservative zero; TDL updated to latest 10.06% for 2023–24 and schema updated.,PD provided detailed documentation on IoT capture and aggregation, transmission to central database, AWS storage/backups, QA/QC and outlier controls, authentication/authorization measures, encryption, and access controls.|16/10/2025,10/09/2025|CLOSED,OPEN then CLOSED after schema updates|VVB confirmed updates: CL1 CLOSED (SEC defaults acceptable); CL2 leakage placeholder and 0.95 factor clarified and schema updated → closed; CL3 rural stove baseline value accepted consistent with prior verified MR → closed; CL4 non-CO2 factors not substantiated → PD applied zero conservatively and schema updated → closed; CL5 TDL updated to 10.06% and schema updated → closed. CL#01 CLOSED.,VVB reviewed monitoring system and security clarifications and supporting documents; accepted monitoring architecture and QA/QC procedures and confirmed updates in MR schema.|Monitoring Report: GS11817_MR VPA02_Bangladesh (17/08/25).docx,ER tool: UPDATED_GS11817_MECD_ER_verification-calculation-tool_BD.xlsx,World Bank Report: clean cooking technologies in Bangladesh.pdf,IPCC data reference (provided but later found insufficient for non-CO2 EF),Power Division system loss statistics 2023–24.pdf,System documentation on IoT capture/transmission/storage/backup,Authentication workflow documentation,AWS security and access policy extracts|CAR ID 01|4.7.2 & 4.7.3|Corrective action requested regarding inconsistencies in monitored parameter reporting and baseline/project calculation elements requiring correction and updated evidence alignment.|Project submitted revised reporting, corrected tables/calculations and provided supporting evidence for corrected baseline/project calculations.|03/11/2025|Closed|VVB reviewed corrected documentation and evidence and confirmed CAR01 is satisfactorily addressed and closed.|Corrected monitoring tables,Updated calculation evidence,Revised MR / schema excerpts|Findings include GS FARs for digital monitoring infrastructure emissions and data security protocols, and CLs for emission reduction parameter justification, leakage schema placeholders, baseline fuel mix justification, non-CO2 emission factors, and TDL updates. Several findings required schema updates on Guardian and were subsequently closed after PD confirmation and VVB re-check.|695b6ae90ea0fa317cdc01c4|3.3.0-rc|ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66|urn:uuid:2d582164-d6bb-4176-bd5f-723090a9cc3b|d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0|VVB Verification Report",
+            "policyId": "1767599197.624837133",
+            "schemaId": "1767599167.133799328",
+            "schemaName": "VVB Verification Report"
+        },
+        "analyticsUpdate": 1771751092899,
+        "files": [
+            "QmbJdM8eAbk8E631SUR4HaxmEN8UdijvRUJNf5oWEd5TNK"
+        ],
+        "documents": [
+            "{\"id\":\"urn:uuid:fbe1b359-6998-431a-b56e-c23f227b977a\",\"type\":[\"VerifiableCredential\"],\"issuer\":\"did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842\",\"issuanceDate\":\"2026-01-05T08:18:23.103Z\",\"@context\":[\"https://www.w3.org/2018/credentials/v1\",\"ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66\"],\"credentialSubject\":[{\"gs_id\":\"11817\",\"vvb_vr_key_project_information\":{\"projectTitle\":\"PoA GS11815- Electric Cooking Program by ATEC – Electric Cooking Program in Bangladesh by ATEC- VPA02\",\"gsId\":\"GS11817\",\"verificationReportVersion\":\"1.0\",\"verificationReportCompletionDate\":\"15/12/2025\",\"monitoringPeriodNumberAndDuration\":\"MP2 Partial verification (12/01/2023 – 27/08/2024 inclusive of both dates)\",\"monitoringReportVersion\":\"MR Report: Version 1, 10/12/2025\",\"monitoringReportSchemaVersion\":\"MR Report schema: Version 2 Dated – 30/11/2025\",\"cme\":\"ATEC Australia-International Pty Ltd\",\"projectRepresentatives\":[],\"hostCountry\":\"Bangladesh\",\"appliedMethodologiesAndStandardizedBaselines\":[\"Methodology for Metered & Measured Energy Cooking Devices, Version 1.1\"],\"activityRequirementsApplied\":[\"Community Services Activities\",\"Renewable Energy Activities\",\"Land Use and Forestry Activities/Risks & Capacities\",\"N/A\"],\"mandatorySectoralScopes\":[\"Sectoral Scope 03: Energy demand\"],\"productRequirementsApplied\":[\"GHG Emissions Reduction & Sequestration\",\"Renewable Energy Label\",\"N/A\"],\"emissionReductionsPeriod\":\"12/01/2023 – 27/08/2024\",\"amountsAchieved\":\"1667.83332\",\"amountsAchievedUnit\":\"GS VERs (tCO2e)/VERs\",\"vvbName\":\"Earthood Services Limited\",\"vvbIdOrCode\":\"E-0066\",\"approverName\":\"Dr. Kaviraj Singh\",\"approverPosition\":\"Executive Director & CEO\",\"approverSignature\":\"Signature present in report (scanned signature block)\"},\"purposeOfVpa\":\"The implemented VPA “Electric Cooking Program in Bangladesh by ATEC – VPA02” under the PoA “Electric Cooking Program by ATEC”, developed by ATEC Australia-International Pty Ltd (ATEC), aims to replace the use of highly polluting non-renewable and fossil fuels used for cooking by households in target areas. This is achieved through distribution and installation of PAYGO-enabled ATEC eCook induction cookstoves with GSM + IoT functionality to record stove location and electricity consumption. The project was implemented in Bangladesh with ~3,254 eCook units distributed during 2022–2024, generating emission reductions during partial verification period of 270 days (12/01/2023–27/08/2024), estimated at 1,667 tCO2e.\",\"scopeOfVerification\":\"Verification conducted under Gold Standard DMRV Pilot Programme (v0.1) to independently assess emission reductions generated through digitally monitored Electric Cooking Program in Bangladesh (VPA02). Scope covered DMRV system architecture, data integrity, and algorithm accuracy in Guardian platform, including evaluation of IoT devices and GSM transmission, cloud storage synchronization, coded calculation logic alignment with methodology equations/parameters, data completeness/outlier/duplication checks, validation of constants (fNRB, grid EF, stove efficiency), and review of data management/privacy/QA procedures. No physical site visit was undertaken; verification performed remotely with full digital access. Physical inspection planned during next full verification cycle.\",\"verificationProcess\":\"Verification was based on review of registered PoA-DD, VPA-DD and monitoring plan, MR + MR schema, GS4GG Principles & Requirements v2.1, DMRV Programme VVB Requirements v0.1 and pilot requirements. Activities included desk-based review of DMRV architecture, documentation and data-flow, algorithm and code review with input-output tests, data integrity checks (duplicates, timestamps, outlier flagging), assessment of data storage/security, cross-verification of sample device consumption data vs Guardian outputs, review of access control/encryption/storage protocols, interviews with CME digital monitoring team, implementers and a recorded household user interview, and review of training/grievance handling procedures.\",\"conclusion\":\"Based on verification of “Electric Cooking Program in Bangladesh by ATEC – VPA02” under PoA “Electric Cooking Program by ATEC” for monitoring period 12/01/2023–27/08/2024, Earthood confirms compliance with GS4GG requirements and DMRV Pilot Programme v0.1. Emission reductions determined per approved methodology “Methodology for Metered & Measured Energy Cooking Devices, Version 1.1”. Partial verification focused on digital monitoring parameters; remaining monitoring plan elements will be verified in full verification stage. Verified emission reductions achieved during this period amount to 1,667 tCO2e submitted for issuance.\",\"verificationTeamMembers\":\"Rahul Dev Gautam (Team Leader, Technical Area Expert TA 3.1 Energy Efficiency, GS approved auditor); Treeshali Sharma (Digital Systems Specialist); Ananya Mishra (Sensor Technology Specialist).\",\"technicalReviewersAndApprovers\":\"Technical Reviewer: Sushant Vashisht (approved Technical Area Expert TA 3.1). Approver: Dr. Kaviraj Singh (Executive Director & CEO).\",\"competenceOfAssessmentTeam\":\"Rahul Dev Gautam served as Team Leader and TA Expert (TA 3.1 Energy Efficiency) with 2+ years in carbon auditing/mitigation; B.Tech Civil + M.Tech Environmental; CQI & IRCA ISO14001 Lead Auditor; experience across India/Africa/SE Asia. Treeshali Sharma served as Digital Systems Specialist with 1+ year experience in monitoring systems, QA/QC checks and digital MR logic. Ananya Mishra served as Sensor Technology Specialist with 2+ years experience in climate-related technical assessments, monitoring systems, M.Tech Soil and Water Engineering, sensor/IoT training, and review of sensor-based monitoring/data integrity.\",\"deskReviewPlanning\":\"Verification performed primarily as desk-based digital assessment of documentation and datasets through Guardian digital monitoring system and supplementary records. Conducted using protocols/checklists aligned to DMRV pilot requirements. Focused on completeness, traceability, consistency and independent data-trace checks to confirm integrity and alignment with applied methodology.\",\"onSiteInspection\":\"No physical site visit was undertaken for this partial verification. Physical inspection will be conducted during next full verification cycle (per DMRV VVB Requirements section 3.1.1).\",\"remoteAuditIfApplicable\":\"Verification was carried out remotely via digital access to system data, documentation, recorded evidence, and remote interviews (CME digital monitoring team, implementers, recorded end-user interview).\",\"samplingApproach\":\"Sampling focused on representative device-level records for cross-verification of consumption data vs Guardian outputs; checks for duplicates, timestamps, outliers; reviewed monitored parameter logic and selected modules of the calculation schema. Sampling also covered interviews and review of grievance/training records.\",\"generalAssessment\":\"General verification assessment covered alignment of implementation with registered PoA-DD and VPA-DD, conformity of operational practices (IoT deployment, data transmission, reporting in Guardian), and review that data/parameters and ER calculations in MR schema are complete, consistent and methodologically correct.\",\"keyProjectInformationAssessment\":\"Key project information reviewed for consistency between MR, schema, registered documentation and applied methodology; checked monitoring period, methodology version, sectoral scope, applied requirements, and completeness of key table fields.\",\"descriptionOfProject\":\"Assessment reviewed project description and operation: PAYGO induction stoves deployed to target households in Bangladesh, digitally metered with IoT/GSM reporting, integrated into Guardian monitoring platform with algorithmic ER calculation consistent with methodology MECD v1.1.\",\"remainingForwardActionRequests\":\"GS-raised FARs for digital monitoring tools were addressed: FAR1 digital infrastructure emissions accounting; FAR2 data security protocols and compliance. Status tracking included open/closure steps and commitments to update MR schema.\",\"postDesignChangesIfApplicable\":\"No major post design changes indicated beyond parameter/schema updates and corrections requested through FAR/CL responses.\",\"monitoringSystemAndSamplingPlan\":\"Monitoring system based on ATEC IoT-enabled stoves transmitting consumption/location data via GSM to cloud database; synchronized to Guardian platform; QA/QC and outlier flagging; secure data storage and access control; grievance and training procedures reviewed. Sampling plan relied on digital data review, representative cross-checks, and remote interviews for partial verification.\",\"emission_reduction\":{\"ER_y\":1667.83332},\"internalQualityControl\":\"Verification report prepared by verification team is reviewed by independent technical review team to confirm compliance with Earthood internal procedures and GS4GG requirements. Technical review team independent of verification team and collectively competent for relevant technical area/sectoral scope. Additional findings may be identified and must be resolved before issuance request.\",\"verificationOpinionAndReport\":\"Verification approach based on risk understanding of digital monitoring, data processing and reporting of ERs and controls ensuring accuracy/completeness/reliability. Earthood planned/performed verification to provide reasonable assurance MR and schema are free from material misstatement. Verification confirmed VPA implemented per VPA-DD; operation conforms to PoA-DD/VPA-DD; digital monitoring/reporting via Guardian aligns with registered documents; MR parameters/calculations complete and methodologically correct.\",\"verifiedGhgDuration\":[\"01/12/2023 – 27/08/2024\"],\"verifiedGhgBaselineEmissions\":[1973],\"verifiedGhgProjectEmissions\":[306],\"verifiedGhgEmissionReductions\":[1667],\"verifiedGhgUnit\":[\"tCO2e/VERs\"],\"abbreviationsSNo\":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26],\"abbreviationsAbbreviation\":[\"ATEC\",\"AWS\",\"CME\",\"DMRV\",\"ER\",\"EC2\",\"RDS\",\"RCP\",\"GS\",\"MR\",\"MRV\",\"PAYGO\",\"PD\",\"PoA\",\"QA/QC\",\"S3\",\"SDG\",\"VPA\",\"VVB\",\"GS4GG\",\"GPS\",\"fNRB\",\"NCV\",\"EF\",\"TDL\",\"TPDDTEC\"],\"abbreviationsFullText\":[\"ATEC Australia–International Pty Ltd\",\"Amazon Web Services\",\"Coordinating/Managing Entity\",\"Digital Monitoring, Reporting and Verification\",\"Emission Reductions\",\"Elastic Compute Cloud (AWS)\",\"Relational Database Service\",\"Registered Crediting Period\",\"Gold Standard\",\"Monitoring Report\",\"Monitoring, Reporting and Verification\",\"Pay-As-You-Go\",\"Project Developer\",\"Programme of Activities\",\"Quality Assurance and Quality Control\",\"Simple Storage Service (AWS)\",\"Sustainable Development Goal\",\"Voluntary Project Activity\",\"Validation and Verification Body\",\"Gold Standard for the Global Goals\",\"Global Positioning System\",\"Fraction of Non-Renewable Biomass\",\"Net Calorific Value\",\"Emission Factor\",\"Technical Distribution Losses\",\"Reduced Emissions from Cooking and Heating – Technologies and Practices to Displace Decentralized Thermal Energy Consumption\"],\"competenceStatementName\":[\"Rahul Dev Gautam\",\"Ananya Mishra\",\"Akkas Aki\",\"Treeshali Sharma\",\"Sushant Vashisht\"],\"competenceStatementEducation\":[\"B.Tech in Civil Engineering; M.Tech in Environmental Engineering\",\"M.Tech Soil and Water Engineering\",\"MBA in Sustainable Development and Management\",\"B.Tech\",\"M.Sc. Environmental Science and Technology\"],\"competenceStatementExperience\":[\"1+ year\",\"2+ Years\",\"14+ years\",\"1+ Years\",\"2+ years\"],\"competenceStatementField\":[\"Civil Engineering\",\"Agriculture and Climate Modeling\",\"Sustainable Development and Management\",\"Computer Science and Engineering\",\"Environment science and technology\"],\"competenceStatementApprovedRoles\":[\"Team Leader YES (VM Only); Validator YES (VM only); Verifier YES (VM only); Local expert YES (India); Financial Expert NO; Technical Reviewer NO\",\"Validator YES; Verifier YES; Local expert YES (India)\",\"Local expert YES (Bangladesh)\",\"Digital Systems Specialist\",\"Technical Reviewer; TA Expert (TA 3.1)\"],\"competenceStatementReviewedBy\":[\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\"],\"competenceStatementReviewedDate\":[\"05/07/2024\",\"05/07/2024\",\"05/07/2024\",\"05/05/2023\",\"05/05/2023\"],\"competenceStatementApprovedBy\":[\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\"],\"competenceStatementApprovedDate\":[\"05/07/2024\",\"05/07/2024\",\"05/07/2024\",\"05/05/2023\",\"05/05/2023\"],\"documentsEvidenceSNo\":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41],\"documentsEvidenceAuthor\":[\"Gold Standard\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Govt of Bangladesh\",\"Project Developer\",\"Angaza\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"CDM\",\"CDM\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Earthood\",\"Project Developer\",\"KBS Certification\",\"Project Developer\",\"IPCC\",\"Bangladesh Power division\",\"Gold Standard\",\"Earthood\",\"Project Developer\"],\"documentsEvidenceTitle\":[\"Principles and Requirements\",\"DMRV-Programme-DMRV-Requirements-pilot-v0.1\",\"Methodology for Metered & Measured Energy Cooking Devices, Version 1.1\",\"PoA GS11815 Electric Cooking Program by ATEC\",\"GS11817 - Electric Cooking Program in Bangladesh by ATEC-VPA02\",\"DMRV-Programme-DMRV-Procedure-pilot-v0.1\",\"DMRV Validation & verification body requirements\",\"1. Monitoring Report - Version 1, 10/12/2025; 2. MR Schema Managed Guardian Service - Version 2 (Dated: 30/11/2025)\",\"DMRV-Programme-DMRV-Requirements-pilot-v0.1\",\"End-User Recorded Interview\",\"Screen recording of End users Ecook app\",\"Grievance Records - Digital trail\",\"Formula linked definitions documentation: https://docs.hedera.com/guardian/guardian/standard-registry/policies/formula-linked-definitions\",\"Ecook data sequence\",\"Workflow Diagram: IoT authentication workflow diagram.png\",\"Azure emission data: Email screenshot on Azure’s emissions data\",\"Personal Data Protection Ordinance, 2025: 2025-05-13-06-35-1c64a2d41ea656769ddd832a36b74f0e.pdf\",\"ATEC Policies: Privacy and Confidentiality Policy; Customer Data Protection Policy; HR Policy and Procedures Manual\",\"GSM Coprocessor data\",\"Data on eCook Services and AWS Infrastructure\",\"Product Specifications Document\",\"Remote Interviews (14/10/2025) and System demonstration call (30/09/2025)\",\"Training Records\",\"Electricity Consumption records\",\"Bangladesh distribution and sales record\",\"Carbon waiver forms\",\"CDM TOOL 30: Calculation of the fraction of non-renewable biomass (Version 4)\",\"CDM TOOL 05: Baseline, project and/or leakage emissions from electricity consumption and monitoring of electricity generation (Version 03.0)\",\"Guardian Algorithm Code Reference Sheet\",\"Bench test report from development phase\",\"Guardian architecture\",\"Python Script to identify the Outliers\",\"GitHub repository: https://github.com/gautamp8/guardian\",\"Outlier Identifier script\",\"VPA2 11817 Verification report MP1\",\"VPA2 11817 Monitoring report MP1\",\"IPCC Guidelines for National Greenhouse Gas Inventories (2006)\",\"Power Division system loss statistics (2023–24).pdf\",\"GS4GG Validation and Verification Standard\",\"Registry search links (GS Assurance; Verra; Puro Earth; GCC Submitted GSC Projects; ICR) - last accessed 30/11/2025\",\"Carbon transfer agreement\"],\"documentsEvidenceReference\":[\"/1/\",\"/2/\",\"/3/\",\"/4/\",\"/5/\",\"/6/\",\"/7/\",\"/8/\",\"/9/\",\"/10/\",\"/11/\",\"/12/\",\"/13/\",\"/14/\",\"/15/\",\"/16/\",\"/17/\",\"/18/\",\"/19/\",\"/20/\",\"/21/\",\"/22/\",\"/23/\",\"/24/\",\"/25/\",\"/26/\",\"/27/\",\"/28/\",\"/29/\",\"/30/\",\"/31/\",\"/32/\",\"/33/\",\"/34/\",\"/35/\",\"/36/\",\"/37/\",\"/38/\",\"/39/\",\"/40/\",\"\"],\"documentsEvidenceNatureOfDocument\":[\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"Internal\",\"Internal\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"Link\",\"\"],\"documentsEvidenceProvider\":[\"Gold Standard\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"CDM\",\"CDM\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Earthood\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"\",\"\"],\"farFindingId\":[\"FAR 1\",\"FAR 2\"],\"farSectionReference\":[\"4.4\",\"4.4\"],\"farDescription\":[\"The developer shall estimate the energy usage attributable to the use of digital monitoring and reporting infrastructure attributable to the project activity conservatively and account these emissions as project emissions to estimate net emission reductions.\",\"The developer shall document data security protocols including user authentication and authorization frameworks and compliance with GDPR and local data protection regulations.\"],\"farProjectParticipantResponse\":[\"ATEC will quantify energy use attributable to digital monitoring/reporting infrastructure and deduct as project emissions. Components include AWS-hosted services, Guardian/Hedera blockchain usage, and device-side telemetry electronics. Method & data sources include cloud kWh from provider reports with regional grid EF; blockchain tx energy; telemetry wattage × hours × active devices; add PE_dMRV,y to project emissions and deduct from net ERs; apply conservative assumptions and maintain audit trail (AWS invoices, Hedera logs, bench tests).\",\"ATEC implements best practices for data security: MFA enforced across tools; access rights via verification; prompt deactivation of inactive accounts; secure shared storage; AWS hosting with strict controls: IP-whitelisted SSH access, non-public databases accessed only via AWS services, SSL certificates, encrypted MQTT and data exchanges (TLS), database transaction logging for traceability, monitoring and investigation.\"],\"farResponseDate\":[\"10/09/2025\",\"10/09/2025\"],\"farStatus\":[\"OPEN (initially)\",\"OPEN (initially)\"],\"farClosureNarrative\":[\"VVB reviewed evidence (Azure emission data for Guardian service across 418 tenants ~0.75 kgCO2e/tenant/year). Approach acceptable and conservative; PD committed to maintaining audit trail and sharing AWS invoices/Hedera logs/bench tests. Initially marked OPEN pending evidence.\",\"VVB reviewed security protocols and IoT workflow authentication diagram. Strong safeguards described; noted lack of formal GDPR certification and requested clarification. Initially marked OPEN pending final confirmation/update.\"],\"farDocumentationProvided\":[\"Azure emission data: Email screenshot on Azure’s emissions data.png\",\"Workflow Diagram: IoT authentication workflow diagram.png\",\"Methodology: 431_V1.1_EE_ICS_Methodology-for-Metered-and-Measured-Energy-Cooking-Devices.pdf\"],\"clFindingId\":[\"CL#01\",\"CL ID 02\"],\"clSectionReference\":[\"4.7\",\"4.3\"],\"clDescription\":[\"Clarifications raised in emission reduction parameter justification and leakage/schema values. (CL#01 covers items resolved/updated including SEC defaults, leakage placeholder, rural stove usage baseline value, non-CO2 factors, and TDL updates.)\",\"Project Developer requested to provide detailed technology and monitoring system description: metering system capture/transmission/storage/backup and calculation utilization; calibration & maintenance requirements of sensors; QA/QC procedures; data security measures and access controls at ATEC and Guardian platform.\"],\"clProjectParticipantResponse\":[\"PD provided MR + ER tool updates and supporting documents for CL1–CL5. Explained SEC parameters applied per methodology defaults and VPA-DD; leakage under Option 2 is 0 and schema placeholder values would be corrected; baseline stove usage value justified for rural BoP population; non-CO2 factors issue resolved by applying conservative zero; TDL updated to latest 10.06% for 2023–24 and schema updated.\",\"PD provided detailed documentation on IoT capture and aggregation, transmission to central database, AWS storage/backups, QA/QC and outlier controls, authentication/authorization measures, encryption, and access controls.\"],\"clResponseDate\":[\"16/10/2025\",\"10/09/2025\"],\"clStatus\":[\"CLOSED\",\"OPEN then CLOSED after schema updates\"],\"clClosureNarrative\":[\"VVB confirmed updates: CL1 CLOSED (SEC defaults acceptable); CL2 leakage placeholder and 0.95 factor clarified and schema updated → closed; CL3 rural stove baseline value accepted consistent with prior verified MR → closed; CL4 non-CO2 factors not substantiated → PD applied zero conservatively and schema updated → closed; CL5 TDL updated to 10.06% and schema updated → closed. CL#01 CLOSED.\",\"VVB reviewed monitoring system and security clarifications and supporting documents; accepted monitoring architecture and QA/QC procedures and confirmed updates in MR schema.\"],\"clDocumentationProvided\":[\"Monitoring Report: GS11817_MR VPA02_Bangladesh (17/08/25).docx\",\"ER tool: UPDATED_GS11817_MECD_ER_verification-calculation-tool_BD.xlsx\",\"World Bank Report: clean cooking technologies in Bangladesh.pdf\",\"IPCC data reference (provided but later found insufficient for non-CO2 EF)\",\"Power Division system loss statistics 2023–24.pdf\",\"System documentation on IoT capture/transmission/storage/backup\",\"Authentication workflow documentation\",\"AWS security and access policy extracts\"],\"carFindingId\":[\"CAR ID 01\"],\"carSectionReference\":[\"4.7.2 & 4.7.3\"],\"carDescription\":[\"Corrective action requested regarding inconsistencies in monitored parameter reporting and baseline/project calculation elements requiring correction and updated evidence alignment.\"],\"carProjectParticipantResponse\":[\"Project submitted revised reporting, corrected tables/calculations and provided supporting evidence for corrected baseline/project calculations.\"],\"carResponseDate\":[\"03/11/2025\"],\"carStatus\":[\"Closed\"],\"carClosureNarrative\":[\"VVB reviewed corrected documentation and evidence and confirmed CAR01 is satisfactorily addressed and closed.\"],\"carDocumentationProvided\":[\"Corrected monitoring tables\",\"Updated calculation evidence\",\"Revised MR / schema excerpts\"],\"findingsGeneralNarrative\":\"Findings include GS FARs for digital monitoring infrastructure emissions and data security protocols, and CLs for emission reduction parameter justification, leakage schema placeholders, baseline fuel mix justification, non-CO2 emission factors, and TDL updates. Several findings required schema updates on Guardian and were subsequently closed after PD confirmation and VVB re-check.\",\"policyId\":\"695b6ae90ea0fa317cdc01c4\",\"guardianVersion\":\"3.3.0-rc\",\"@context\":[\"ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66\"],\"id\":\"urn:uuid:2d582164-d6bb-4176-bd5f-723090a9cc3b\",\"type\":\"d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0\"}],\"proof\":{\"type\":\"Ed25519Signature2018\",\"created\":\"2026-01-05T08:18:23Z\",\"verificationMethod\":\"did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842#did-root-key\",\"proofPurpose\":\"assertionMethod\",\"jws\":\"eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..FoacwpAOB4Kb3LmeVEpSKCgTSvElNQXI6-jSYnSrtC3ScvqagL2romrehEu486-AsG_SonCprDL0Zy_SEsQwDg\"}}"
+        ],
+        "topics": [],
+        "tokens": [],
+        "sequenceNumber": 11,
+        "loaded": true,
+        "parsedContextId": {
+            "context": "QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66",
+            "type": "d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0"
+        },
+        "_id": "695b75f8b53db5f7a687b1c9"
+    },
+    "history": [
+        {
+            "lastUpdate": 1768336734349,
+            "topicId": "0.0.7561138",
+            "consensusTimestamp": "1767601105.625149000",
+            "owner": "0.0.6171061",
+            "uuid": "5a657170-336e-4505-95ca-0023c39e07df",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842",
+                "relationships": [
+                    "1767599430.841141131"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_verification_report_hedera",
+                "startMessage": null,
+                "entityType": "verification_report",
+                "option": {
+                    "status": "Submitted"
+                }
+            },
+            "analytics": {
+                "textSearch": "0.0.7561138|0.0.6171061|1767601105.625149000|5a657170-336e-4505-95ca-0023c39e07df|ISSUE|VC-Document|en-US||did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842|NEW|save_verification_report_hedera|verification_report|1767599197.624837133|11817|[object Object]|The implemented VPA “Electric Cooking Program in Bangladesh by ATEC – VPA02” under the PoA “Electric Cooking Program by ATEC”, developed by ATEC Australia-International Pty Ltd (ATEC), aims to replace the use of highly polluting non-renewable and fossil fuels used for cooking by households in target areas. This is achieved through distribution and installation of PAYGO-enabled ATEC eCook induction cookstoves with GSM + IoT functionality to record stove location and electricity consumption. The project was implemented in Bangladesh with ~3,254 eCook units distributed during 2022–2024, generating emission reductions during partial verification period of 270 days (12/01/2023–27/08/2024), estimated at 1,667 tCO2e.|Verification conducted under Gold Standard DMRV Pilot Programme (v0.1) to independently assess emission reductions generated through digitally monitored Electric Cooking Program in Bangladesh (VPA02). Scope covered DMRV system architecture, data integrity, and algorithm accuracy in Guardian platform, including evaluation of IoT devices and GSM transmission, cloud storage synchronization, coded calculation logic alignment with methodology equations/parameters, data completeness/outlier/duplication checks, validation of constants (fNRB, grid EF, stove efficiency), and review of data management/privacy/QA procedures. No physical site visit was undertaken; verification performed remotely with full digital access. Physical inspection planned during next full verification cycle.|Verification was based on review of registered PoA-DD, VPA-DD and monitoring plan, MR + MR schema, GS4GG Principles & Requirements v2.1, DMRV Programme VVB Requirements v0.1 and pilot requirements. Activities included desk-based review of DMRV architecture, documentation and data-flow, algorithm and code review with input-output tests, data integrity checks (duplicates, timestamps, outlier flagging), assessment of data storage/security, cross-verification of sample device consumption data vs Guardian outputs, review of access control/encryption/storage protocols, interviews with CME digital monitoring team, implementers and a recorded household user interview, and review of training/grievance handling procedures.|Based on verification of “Electric Cooking Program in Bangladesh by ATEC – VPA02” under PoA “Electric Cooking Program by ATEC” for monitoring period 12/01/2023–27/08/2024, Earthood confirms compliance with GS4GG requirements and DMRV Pilot Programme v0.1. Emission reductions determined per approved methodology “Methodology for Metered & Measured Energy Cooking Devices, Version 1.1”. Partial verification focused on digital monitoring parameters; remaining monitoring plan elements will be verified in full verification stage. Verified emission reductions achieved during this period amount to 1,667 tCO2e submitted for issuance.|Rahul Dev Gautam (Team Leader, Technical Area Expert TA 3.1 Energy Efficiency, GS approved auditor); Treeshali Sharma (Digital Systems Specialist); Ananya Mishra (Sensor Technology Specialist).|Technical Reviewer: Sushant Vashisht (approved Technical Area Expert TA 3.1). Approver: Dr. Kaviraj Singh (Executive Director & CEO).|Rahul Dev Gautam served as Team Leader and TA Expert (TA 3.1 Energy Efficiency) with 2+ years in carbon auditing/mitigation; B.Tech Civil + M.Tech Environmental; CQI & IRCA ISO14001 Lead Auditor; experience across India/Africa/SE Asia. Treeshali Sharma served as Digital Systems Specialist with 1+ year experience in monitoring systems, QA/QC checks and digital MR logic. Ananya Mishra served as Sensor Technology Specialist with 2+ years experience in climate-related technical assessments, monitoring systems, M.Tech Soil and Water Engineering, sensor/IoT training, and review of sensor-based monitoring/data integrity.|Verification performed primarily as desk-based digital assessment of documentation and datasets through Guardian digital monitoring system and supplementary records. Conducted using protocols/checklists aligned to DMRV pilot requirements. Focused on completeness, traceability, consistency and independent data-trace checks to confirm integrity and alignment with applied methodology.|No physical site visit was undertaken for this partial verification. Physical inspection will be conducted during next full verification cycle (per DMRV VVB Requirements section 3.1.1).|Verification was carried out remotely via digital access to system data, documentation, recorded evidence, and remote interviews (CME digital monitoring team, implementers, recorded end-user interview).|Sampling focused on representative device-level records for cross-verification of consumption data vs Guardian outputs; checks for duplicates, timestamps, outliers; reviewed monitored parameter logic and selected modules of the calculation schema. Sampling also covered interviews and review of grievance/training records.|General verification assessment covered alignment of implementation with registered PoA-DD and VPA-DD, conformity of operational practices (IoT deployment, data transmission, reporting in Guardian), and review that data/parameters and ER calculations in MR schema are complete, consistent and methodologically correct.|Key project information reviewed for consistency between MR, schema, registered documentation and applied methodology; checked monitoring period, methodology version, sectoral scope, applied requirements, and completeness of key table fields.|Assessment reviewed project description and operation: PAYGO induction stoves deployed to target households in Bangladesh, digitally metered with IoT/GSM reporting, integrated into Guardian monitoring platform with algorithmic ER calculation consistent with methodology MECD v1.1.|GS-raised FARs for digital monitoring tools were addressed: FAR1 digital infrastructure emissions accounting; FAR2 data security protocols and compliance. Status tracking included open/closure steps and commitments to update MR schema.|No major post design changes indicated beyond parameter/schema updates and corrections requested through FAR/CL responses.|Monitoring system based on ATEC IoT-enabled stoves transmitting consumption/location data via GSM to cloud database; synchronized to Guardian platform; QA/QC and outlier flagging; secure data storage and access control; grievance and training procedures reviewed. Sampling plan relied on digital data review, representative cross-checks, and remote interviews for partial verification.|Verification report prepared by verification team is reviewed by independent technical review team to confirm compliance with Earthood internal procedures and GS4GG requirements. Technical review team independent of verification team and collectively competent for relevant technical area/sectoral scope. Additional findings may be identified and must be resolved before issuance request.|Verification approach based on risk understanding of digital monitoring, data processing and reporting of ERs and controls ensuring accuracy/completeness/reliability. Earthood planned/performed verification to provide reasonable assurance MR and schema are free from material misstatement. Verification confirmed VPA implemented per VPA-DD; operation conforms to PoA-DD/VPA-DD; digital monitoring/reporting via Guardian aligns with registered documents; MR parameters/calculations complete and methodologically correct.|01/12/2023 – 27/08/2024|1973|306|1667|tCO2e/VERs|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26|ATEC,AWS,CME,DMRV,ER,EC2,RDS,RCP,GS,MR,MRV,PAYGO,PD,PoA,QA/QC,S3,SDG,VPA,VVB,GS4GG,GPS,fNRB,NCV,EF,TDL,TPDDTEC|ATEC Australia–International Pty Ltd,Amazon Web Services,Coordinating/Managing Entity,Digital Monitoring, Reporting and Verification,Emission Reductions,Elastic Compute Cloud (AWS),Relational Database Service,Registered Crediting Period,Gold Standard,Monitoring Report,Monitoring, Reporting and Verification,Pay-As-You-Go,Project Developer,Programme of Activities,Quality Assurance and Quality Control,Simple Storage Service (AWS),Sustainable Development Goal,Voluntary Project Activity,Validation and Verification Body,Gold Standard for the Global Goals,Global Positioning System,Fraction of Non-Renewable Biomass,Net Calorific Value,Emission Factor,Technical Distribution Losses,Reduced Emissions from Cooking and Heating – Technologies and Practices to Displace Decentralized Thermal Energy Consumption|Rahul Dev Gautam,Ananya Mishra,Akkas Aki,Treeshali Sharma,Sushant Vashisht|B.Tech in Civil Engineering; M.Tech in Environmental Engineering,M.Tech Soil and Water Engineering,MBA in Sustainable Development and Management,B.Tech,M.Sc. Environmental Science and Technology|1+ year,2+ Years,14+ years,1+ Years,2+ years|Civil Engineering,Agriculture and Climate Modeling,Sustainable Development and Management,Computer Science and Engineering,Environment science and technology|Team Leader YES (VM Only); Validator YES (VM only); Verifier YES (VM only); Local expert YES (India); Financial Expert NO; Technical Reviewer NO,Validator YES; Verifier YES; Local expert YES (India),Local expert YES (Bangladesh),Digital Systems Specialist,Technical Reviewer; TA Expert (TA 3.1)|Shifali Guleria,Shifali Guleria,Shifali Guleria,Shifali Guleria,Shifali Guleria|05/07/2024,05/07/2024,05/07/2024,05/05/2023,05/05/2023|Deepika Mahala,Deepika Mahala,Deepika Mahala,Deepika Mahala,Deepika Mahala|1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41|Gold Standard,Gold Standard,Gold Standard,Project Developer,Project Developer,Gold Standard,Gold Standard,Project Developer,Gold Standard,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Govt of Bangladesh,Project Developer,Angaza,Project Developer,Project Developer,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,CDM,CDM,Project Developer,Project Developer,Project Developer,Earthood,Earthood,Project Developer,KBS Certification,Project Developer,IPCC,Bangladesh Power division,Gold Standard,Earthood,Project Developer|Principles and Requirements,DMRV-Programme-DMRV-Requirements-pilot-v0.1,Methodology for Metered & Measured Energy Cooking Devices, Version 1.1,PoA GS11815 Electric Cooking Program by ATEC,GS11817 - Electric Cooking Program in Bangladesh by ATEC-VPA02,DMRV-Programme-DMRV-Procedure-pilot-v0.1,DMRV Validation & verification body requirements,1. Monitoring Report - Version 1, 10/12/2025; 2. MR Schema Managed Guardian Service - Version 2 (Dated: 30/11/2025),DMRV-Programme-DMRV-Requirements-pilot-v0.1,End-User Recorded Interview,Screen recording of End users Ecook app,Grievance Records - Digital trail,Formula linked definitions documentation: https://docs.hedera.com/guardian/guardian/standard-registry/policies/formula-linked-definitions,Ecook data sequence,Workflow Diagram: IoT authentication workflow diagram.png,Azure emission data: Email screenshot on Azure’s emissions data,Personal Data Protection Ordinance, 2025: 2025-05-13-06-35-1c64a2d41ea656769ddd832a36b74f0e.pdf,ATEC Policies: Privacy and Confidentiality Policy; Customer Data Protection Policy; HR Policy and Procedures Manual,GSM Coprocessor data,Data on eCook Services and AWS Infrastructure,Product Specifications Document,Remote Interviews (14/10/2025) and System demonstration call (30/09/2025),Training Records,Electricity Consumption records,Bangladesh distribution and sales record,Carbon waiver forms,CDM TOOL 30: Calculation of the fraction of non-renewable biomass (Version 4),CDM TOOL 05: Baseline, project and/or leakage emissions from electricity consumption and monitoring of electricity generation (Version 03.0),Guardian Algorithm Code Reference Sheet,Bench test report from development phase,Guardian architecture,Python Script to identify the Outliers,GitHub repository: https://github.com/gautamp8/guardian,Outlier Identifier script,VPA2 11817 Verification report MP1,VPA2 11817 Monitoring report MP1,IPCC Guidelines for National Greenhouse Gas Inventories (2006),Power Division system loss statistics (2023–24).pdf,GS4GG Validation and Verification Standard,Registry search links (GS Assurance; Verra; Puro Earth; GCC Submitted GSC Projects; ICR) - last accessed 30/11/2025,Carbon transfer agreement|/1/,/2/,/3/,/4/,/5/,/6/,/7/,/8/,/9/,/10/,/11/,/12/,/13/,/14/,/15/,/16/,/17/,/18/,/19/,/20/,/21/,/22/,/23/,/24/,/25/,/26/,/27/,/28/,/29/,/30/,/31/,/32/,/33/,/34/,/35/,/36/,/37/,/38/,/39/,/40/,|External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,External,Internal,Internal,External,External,External,External,External,External,Link,|Gold Standard,Gold Standard,Gold Standard,Project Developer,Project Developer,Gold Standard,Project Developer,Project Developer,Gold Standard,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Project Developer,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,CDM,CDM,Project Developer,Project Developer,Project Developer,Earthood,Earthood,Earthood,Project Developer,Project Developer,Project Developer,Project Developer,Gold Standard,,|FAR 1,FAR 2|4.4,4.4|The developer shall estimate the energy usage attributable to the use of digital monitoring and reporting infrastructure attributable to the project activity conservatively and account these emissions as project emissions to estimate net emission reductions.,The developer shall document data security protocols including user authentication and authorization frameworks and compliance with GDPR and local data protection regulations.|ATEC will quantify energy use attributable to digital monitoring/reporting infrastructure and deduct as project emissions. Components include AWS-hosted services, Guardian/Hedera blockchain usage, and device-side telemetry electronics. Method & data sources include cloud kWh from provider reports with regional grid EF; blockchain tx energy; telemetry wattage × hours × active devices; add PE_dMRV,y to project emissions and deduct from net ERs; apply conservative assumptions and maintain audit trail (AWS invoices, Hedera logs, bench tests).,ATEC implements best practices for data security: MFA enforced across tools; access rights via verification; prompt deactivation of inactive accounts; secure shared storage; AWS hosting with strict controls: IP-whitelisted SSH access, non-public databases accessed only via AWS services, SSL certificates, encrypted MQTT and data exchanges (TLS), database transaction logging for traceability, monitoring and investigation.|10/09/2025,10/09/2025|OPEN (initially),OPEN (initially)|VVB reviewed evidence (Azure emission data for Guardian service across 418 tenants ~0.75 kgCO2e/tenant/year). Approach acceptable and conservative; PD committed to maintaining audit trail and sharing AWS invoices/Hedera logs/bench tests. Initially marked OPEN pending evidence.,VVB reviewed security protocols and IoT workflow authentication diagram. Strong safeguards described; noted lack of formal GDPR certification and requested clarification. Initially marked OPEN pending final confirmation/update.|Azure emission data: Email screenshot on Azure’s emissions data.png,Workflow Diagram: IoT authentication workflow diagram.png,Methodology: 431_V1.1_EE_ICS_Methodology-for-Metered-and-Measured-Energy-Cooking-Devices.pdf|CL#01,CL ID 02|4.7,4.3|Clarifications raised in emission reduction parameter justification and leakage/schema values. (CL#01 covers items resolved/updated including SEC defaults, leakage placeholder, rural stove usage baseline value, non-CO2 factors, and TDL updates.),Project Developer requested to provide detailed technology and monitoring system description: metering system capture/transmission/storage/backup and calculation utilization; calibration & maintenance requirements of sensors; QA/QC procedures; data security measures and access controls at ATEC and Guardian platform.|PD provided MR + ER tool updates and supporting documents for CL1–CL5. Explained SEC parameters applied per methodology defaults and VPA-DD; leakage under Option 2 is 0 and schema placeholder values would be corrected; baseline stove usage value justified for rural BoP population; non-CO2 factors issue resolved by applying conservative zero; TDL updated to latest 10.06% for 2023–24 and schema updated.,PD provided detailed documentation on IoT capture and aggregation, transmission to central database, AWS storage/backups, QA/QC and outlier controls, authentication/authorization measures, encryption, and access controls.|16/10/2025,10/09/2025|CLOSED,OPEN then CLOSED after schema updates|VVB confirmed updates: CL1 CLOSED (SEC defaults acceptable); CL2 leakage placeholder and 0.95 factor clarified and schema updated → closed; CL3 rural stove baseline value accepted consistent with prior verified MR → closed; CL4 non-CO2 factors not substantiated → PD applied zero conservatively and schema updated → closed; CL5 TDL updated to 10.06% and schema updated → closed. CL#01 CLOSED.,VVB reviewed monitoring system and security clarifications and supporting documents; accepted monitoring architecture and QA/QC procedures and confirmed updates in MR schema.|Monitoring Report: GS11817_MR VPA02_Bangladesh (17/08/25).docx,ER tool: UPDATED_GS11817_MECD_ER_verification-calculation-tool_BD.xlsx,World Bank Report: clean cooking technologies in Bangladesh.pdf,IPCC data reference (provided but later found insufficient for non-CO2 EF),Power Division system loss statistics 2023–24.pdf,System documentation on IoT capture/transmission/storage/backup,Authentication workflow documentation,AWS security and access policy extracts|CAR ID 01|4.7.2 & 4.7.3|Corrective action requested regarding inconsistencies in monitored parameter reporting and baseline/project calculation elements requiring correction and updated evidence alignment.|Project submitted revised reporting, corrected tables/calculations and provided supporting evidence for corrected baseline/project calculations.|03/11/2025|Closed|VVB reviewed corrected documentation and evidence and confirmed CAR01 is satisfactorily addressed and closed.|Corrected monitoring tables,Updated calculation evidence,Revised MR / schema excerpts|Findings include GS FARs for digital monitoring infrastructure emissions and data security protocols, and CLs for emission reduction parameter justification, leakage schema placeholders, baseline fuel mix justification, non-CO2 emission factors, and TDL updates. Several findings required schema updates on Guardian and were subsequently closed after PD confirmation and VVB re-check.|695b6ae90ea0fa317cdc01c4|3.3.0-rc|ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66|urn:uuid:2d582164-d6bb-4176-bd5f-723090a9cc3b|d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0|VVB Verification Report",
+                "policyId": "1767599197.624837133",
+                "schemaId": "1767599167.133799328",
+                "schemaName": "VVB Verification Report"
+            },
+            "analyticsUpdate": 1771751092899,
+            "files": [
+                "QmbJdM8eAbk8E631SUR4HaxmEN8UdijvRUJNf5oWEd5TNK"
+            ],
+            "documents": [
+                "{\"id\":\"urn:uuid:fbe1b359-6998-431a-b56e-c23f227b977a\",\"type\":[\"VerifiableCredential\"],\"issuer\":\"did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842\",\"issuanceDate\":\"2026-01-05T08:18:23.103Z\",\"@context\":[\"https://www.w3.org/2018/credentials/v1\",\"ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66\"],\"credentialSubject\":[{\"gs_id\":\"11817\",\"vvb_vr_key_project_information\":{\"projectTitle\":\"PoA GS11815- Electric Cooking Program by ATEC – Electric Cooking Program in Bangladesh by ATEC- VPA02\",\"gsId\":\"GS11817\",\"verificationReportVersion\":\"1.0\",\"verificationReportCompletionDate\":\"15/12/2025\",\"monitoringPeriodNumberAndDuration\":\"MP2 Partial verification (12/01/2023 – 27/08/2024 inclusive of both dates)\",\"monitoringReportVersion\":\"MR Report: Version 1, 10/12/2025\",\"monitoringReportSchemaVersion\":\"MR Report schema: Version 2 Dated – 30/11/2025\",\"cme\":\"ATEC Australia-International Pty Ltd\",\"projectRepresentatives\":[],\"hostCountry\":\"Bangladesh\",\"appliedMethodologiesAndStandardizedBaselines\":[\"Methodology for Metered & Measured Energy Cooking Devices, Version 1.1\"],\"activityRequirementsApplied\":[\"Community Services Activities\",\"Renewable Energy Activities\",\"Land Use and Forestry Activities/Risks & Capacities\",\"N/A\"],\"mandatorySectoralScopes\":[\"Sectoral Scope 03: Energy demand\"],\"productRequirementsApplied\":[\"GHG Emissions Reduction & Sequestration\",\"Renewable Energy Label\",\"N/A\"],\"emissionReductionsPeriod\":\"12/01/2023 – 27/08/2024\",\"amountsAchieved\":\"1667.83332\",\"amountsAchievedUnit\":\"GS VERs (tCO2e)/VERs\",\"vvbName\":\"Earthood Services Limited\",\"vvbIdOrCode\":\"E-0066\",\"approverName\":\"Dr. Kaviraj Singh\",\"approverPosition\":\"Executive Director & CEO\",\"approverSignature\":\"Signature present in report (scanned signature block)\"},\"purposeOfVpa\":\"The implemented VPA “Electric Cooking Program in Bangladesh by ATEC – VPA02” under the PoA “Electric Cooking Program by ATEC”, developed by ATEC Australia-International Pty Ltd (ATEC), aims to replace the use of highly polluting non-renewable and fossil fuels used for cooking by households in target areas. This is achieved through distribution and installation of PAYGO-enabled ATEC eCook induction cookstoves with GSM + IoT functionality to record stove location and electricity consumption. The project was implemented in Bangladesh with ~3,254 eCook units distributed during 2022–2024, generating emission reductions during partial verification period of 270 days (12/01/2023–27/08/2024), estimated at 1,667 tCO2e.\",\"scopeOfVerification\":\"Verification conducted under Gold Standard DMRV Pilot Programme (v0.1) to independently assess emission reductions generated through digitally monitored Electric Cooking Program in Bangladesh (VPA02). Scope covered DMRV system architecture, data integrity, and algorithm accuracy in Guardian platform, including evaluation of IoT devices and GSM transmission, cloud storage synchronization, coded calculation logic alignment with methodology equations/parameters, data completeness/outlier/duplication checks, validation of constants (fNRB, grid EF, stove efficiency), and review of data management/privacy/QA procedures. No physical site visit was undertaken; verification performed remotely with full digital access. Physical inspection planned during next full verification cycle.\",\"verificationProcess\":\"Verification was based on review of registered PoA-DD, VPA-DD and monitoring plan, MR + MR schema, GS4GG Principles & Requirements v2.1, DMRV Programme VVB Requirements v0.1 and pilot requirements. Activities included desk-based review of DMRV architecture, documentation and data-flow, algorithm and code review with input-output tests, data integrity checks (duplicates, timestamps, outlier flagging), assessment of data storage/security, cross-verification of sample device consumption data vs Guardian outputs, review of access control/encryption/storage protocols, interviews with CME digital monitoring team, implementers and a recorded household user interview, and review of training/grievance handling procedures.\",\"conclusion\":\"Based on verification of “Electric Cooking Program in Bangladesh by ATEC – VPA02” under PoA “Electric Cooking Program by ATEC” for monitoring period 12/01/2023–27/08/2024, Earthood confirms compliance with GS4GG requirements and DMRV Pilot Programme v0.1. Emission reductions determined per approved methodology “Methodology for Metered & Measured Energy Cooking Devices, Version 1.1”. Partial verification focused on digital monitoring parameters; remaining monitoring plan elements will be verified in full verification stage. Verified emission reductions achieved during this period amount to 1,667 tCO2e submitted for issuance.\",\"verificationTeamMembers\":\"Rahul Dev Gautam (Team Leader, Technical Area Expert TA 3.1 Energy Efficiency, GS approved auditor); Treeshali Sharma (Digital Systems Specialist); Ananya Mishra (Sensor Technology Specialist).\",\"technicalReviewersAndApprovers\":\"Technical Reviewer: Sushant Vashisht (approved Technical Area Expert TA 3.1). Approver: Dr. Kaviraj Singh (Executive Director & CEO).\",\"competenceOfAssessmentTeam\":\"Rahul Dev Gautam served as Team Leader and TA Expert (TA 3.1 Energy Efficiency) with 2+ years in carbon auditing/mitigation; B.Tech Civil + M.Tech Environmental; CQI & IRCA ISO14001 Lead Auditor; experience across India/Africa/SE Asia. Treeshali Sharma served as Digital Systems Specialist with 1+ year experience in monitoring systems, QA/QC checks and digital MR logic. Ananya Mishra served as Sensor Technology Specialist with 2+ years experience in climate-related technical assessments, monitoring systems, M.Tech Soil and Water Engineering, sensor/IoT training, and review of sensor-based monitoring/data integrity.\",\"deskReviewPlanning\":\"Verification performed primarily as desk-based digital assessment of documentation and datasets through Guardian digital monitoring system and supplementary records. Conducted using protocols/checklists aligned to DMRV pilot requirements. Focused on completeness, traceability, consistency and independent data-trace checks to confirm integrity and alignment with applied methodology.\",\"onSiteInspection\":\"No physical site visit was undertaken for this partial verification. Physical inspection will be conducted during next full verification cycle (per DMRV VVB Requirements section 3.1.1).\",\"remoteAuditIfApplicable\":\"Verification was carried out remotely via digital access to system data, documentation, recorded evidence, and remote interviews (CME digital monitoring team, implementers, recorded end-user interview).\",\"samplingApproach\":\"Sampling focused on representative device-level records for cross-verification of consumption data vs Guardian outputs; checks for duplicates, timestamps, outliers; reviewed monitored parameter logic and selected modules of the calculation schema. Sampling also covered interviews and review of grievance/training records.\",\"generalAssessment\":\"General verification assessment covered alignment of implementation with registered PoA-DD and VPA-DD, conformity of operational practices (IoT deployment, data transmission, reporting in Guardian), and review that data/parameters and ER calculations in MR schema are complete, consistent and methodologically correct.\",\"keyProjectInformationAssessment\":\"Key project information reviewed for consistency between MR, schema, registered documentation and applied methodology; checked monitoring period, methodology version, sectoral scope, applied requirements, and completeness of key table fields.\",\"descriptionOfProject\":\"Assessment reviewed project description and operation: PAYGO induction stoves deployed to target households in Bangladesh, digitally metered with IoT/GSM reporting, integrated into Guardian monitoring platform with algorithmic ER calculation consistent with methodology MECD v1.1.\",\"remainingForwardActionRequests\":\"GS-raised FARs for digital monitoring tools were addressed: FAR1 digital infrastructure emissions accounting; FAR2 data security protocols and compliance. Status tracking included open/closure steps and commitments to update MR schema.\",\"postDesignChangesIfApplicable\":\"No major post design changes indicated beyond parameter/schema updates and corrections requested through FAR/CL responses.\",\"monitoringSystemAndSamplingPlan\":\"Monitoring system based on ATEC IoT-enabled stoves transmitting consumption/location data via GSM to cloud database; synchronized to Guardian platform; QA/QC and outlier flagging; secure data storage and access control; grievance and training procedures reviewed. Sampling plan relied on digital data review, representative cross-checks, and remote interviews for partial verification.\",\"emission_reduction\":{\"ER_y\":1667.83332},\"internalQualityControl\":\"Verification report prepared by verification team is reviewed by independent technical review team to confirm compliance with Earthood internal procedures and GS4GG requirements. Technical review team independent of verification team and collectively competent for relevant technical area/sectoral scope. Additional findings may be identified and must be resolved before issuance request.\",\"verificationOpinionAndReport\":\"Verification approach based on risk understanding of digital monitoring, data processing and reporting of ERs and controls ensuring accuracy/completeness/reliability. Earthood planned/performed verification to provide reasonable assurance MR and schema are free from material misstatement. Verification confirmed VPA implemented per VPA-DD; operation conforms to PoA-DD/VPA-DD; digital monitoring/reporting via Guardian aligns with registered documents; MR parameters/calculations complete and methodologically correct.\",\"verifiedGhgDuration\":[\"01/12/2023 – 27/08/2024\"],\"verifiedGhgBaselineEmissions\":[1973],\"verifiedGhgProjectEmissions\":[306],\"verifiedGhgEmissionReductions\":[1667],\"verifiedGhgUnit\":[\"tCO2e/VERs\"],\"abbreviationsSNo\":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26],\"abbreviationsAbbreviation\":[\"ATEC\",\"AWS\",\"CME\",\"DMRV\",\"ER\",\"EC2\",\"RDS\",\"RCP\",\"GS\",\"MR\",\"MRV\",\"PAYGO\",\"PD\",\"PoA\",\"QA/QC\",\"S3\",\"SDG\",\"VPA\",\"VVB\",\"GS4GG\",\"GPS\",\"fNRB\",\"NCV\",\"EF\",\"TDL\",\"TPDDTEC\"],\"abbreviationsFullText\":[\"ATEC Australia–International Pty Ltd\",\"Amazon Web Services\",\"Coordinating/Managing Entity\",\"Digital Monitoring, Reporting and Verification\",\"Emission Reductions\",\"Elastic Compute Cloud (AWS)\",\"Relational Database Service\",\"Registered Crediting Period\",\"Gold Standard\",\"Monitoring Report\",\"Monitoring, Reporting and Verification\",\"Pay-As-You-Go\",\"Project Developer\",\"Programme of Activities\",\"Quality Assurance and Quality Control\",\"Simple Storage Service (AWS)\",\"Sustainable Development Goal\",\"Voluntary Project Activity\",\"Validation and Verification Body\",\"Gold Standard for the Global Goals\",\"Global Positioning System\",\"Fraction of Non-Renewable Biomass\",\"Net Calorific Value\",\"Emission Factor\",\"Technical Distribution Losses\",\"Reduced Emissions from Cooking and Heating – Technologies and Practices to Displace Decentralized Thermal Energy Consumption\"],\"competenceStatementName\":[\"Rahul Dev Gautam\",\"Ananya Mishra\",\"Akkas Aki\",\"Treeshali Sharma\",\"Sushant Vashisht\"],\"competenceStatementEducation\":[\"B.Tech in Civil Engineering; M.Tech in Environmental Engineering\",\"M.Tech Soil and Water Engineering\",\"MBA in Sustainable Development and Management\",\"B.Tech\",\"M.Sc. Environmental Science and Technology\"],\"competenceStatementExperience\":[\"1+ year\",\"2+ Years\",\"14+ years\",\"1+ Years\",\"2+ years\"],\"competenceStatementField\":[\"Civil Engineering\",\"Agriculture and Climate Modeling\",\"Sustainable Development and Management\",\"Computer Science and Engineering\",\"Environment science and technology\"],\"competenceStatementApprovedRoles\":[\"Team Leader YES (VM Only); Validator YES (VM only); Verifier YES (VM only); Local expert YES (India); Financial Expert NO; Technical Reviewer NO\",\"Validator YES; Verifier YES; Local expert YES (India)\",\"Local expert YES (Bangladesh)\",\"Digital Systems Specialist\",\"Technical Reviewer; TA Expert (TA 3.1)\"],\"competenceStatementReviewedBy\":[\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\",\"Shifali Guleria\"],\"competenceStatementReviewedDate\":[\"05/07/2024\",\"05/07/2024\",\"05/07/2024\",\"05/05/2023\",\"05/05/2023\"],\"competenceStatementApprovedBy\":[\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\",\"Deepika Mahala\"],\"competenceStatementApprovedDate\":[\"05/07/2024\",\"05/07/2024\",\"05/07/2024\",\"05/05/2023\",\"05/05/2023\"],\"documentsEvidenceSNo\":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41],\"documentsEvidenceAuthor\":[\"Gold Standard\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Govt of Bangladesh\",\"Project Developer\",\"Angaza\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"CDM\",\"CDM\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Earthood\",\"Project Developer\",\"KBS Certification\",\"Project Developer\",\"IPCC\",\"Bangladesh Power division\",\"Gold Standard\",\"Earthood\",\"Project Developer\"],\"documentsEvidenceTitle\":[\"Principles and Requirements\",\"DMRV-Programme-DMRV-Requirements-pilot-v0.1\",\"Methodology for Metered & Measured Energy Cooking Devices, Version 1.1\",\"PoA GS11815 Electric Cooking Program by ATEC\",\"GS11817 - Electric Cooking Program in Bangladesh by ATEC-VPA02\",\"DMRV-Programme-DMRV-Procedure-pilot-v0.1\",\"DMRV Validation & verification body requirements\",\"1. Monitoring Report - Version 1, 10/12/2025; 2. MR Schema Managed Guardian Service - Version 2 (Dated: 30/11/2025)\",\"DMRV-Programme-DMRV-Requirements-pilot-v0.1\",\"End-User Recorded Interview\",\"Screen recording of End users Ecook app\",\"Grievance Records - Digital trail\",\"Formula linked definitions documentation: https://docs.hedera.com/guardian/guardian/standard-registry/policies/formula-linked-definitions\",\"Ecook data sequence\",\"Workflow Diagram: IoT authentication workflow diagram.png\",\"Azure emission data: Email screenshot on Azure’s emissions data\",\"Personal Data Protection Ordinance, 2025: 2025-05-13-06-35-1c64a2d41ea656769ddd832a36b74f0e.pdf\",\"ATEC Policies: Privacy and Confidentiality Policy; Customer Data Protection Policy; HR Policy and Procedures Manual\",\"GSM Coprocessor data\",\"Data on eCook Services and AWS Infrastructure\",\"Product Specifications Document\",\"Remote Interviews (14/10/2025) and System demonstration call (30/09/2025)\",\"Training Records\",\"Electricity Consumption records\",\"Bangladesh distribution and sales record\",\"Carbon waiver forms\",\"CDM TOOL 30: Calculation of the fraction of non-renewable biomass (Version 4)\",\"CDM TOOL 05: Baseline, project and/or leakage emissions from electricity consumption and monitoring of electricity generation (Version 03.0)\",\"Guardian Algorithm Code Reference Sheet\",\"Bench test report from development phase\",\"Guardian architecture\",\"Python Script to identify the Outliers\",\"GitHub repository: https://github.com/gautamp8/guardian\",\"Outlier Identifier script\",\"VPA2 11817 Verification report MP1\",\"VPA2 11817 Monitoring report MP1\",\"IPCC Guidelines for National Greenhouse Gas Inventories (2006)\",\"Power Division system loss statistics (2023–24).pdf\",\"GS4GG Validation and Verification Standard\",\"Registry search links (GS Assurance; Verra; Puro Earth; GCC Submitted GSC Projects; ICR) - last accessed 30/11/2025\",\"Carbon transfer agreement\"],\"documentsEvidenceReference\":[\"/1/\",\"/2/\",\"/3/\",\"/4/\",\"/5/\",\"/6/\",\"/7/\",\"/8/\",\"/9/\",\"/10/\",\"/11/\",\"/12/\",\"/13/\",\"/14/\",\"/15/\",\"/16/\",\"/17/\",\"/18/\",\"/19/\",\"/20/\",\"/21/\",\"/22/\",\"/23/\",\"/24/\",\"/25/\",\"/26/\",\"/27/\",\"/28/\",\"/29/\",\"/30/\",\"/31/\",\"/32/\",\"/33/\",\"/34/\",\"/35/\",\"/36/\",\"/37/\",\"/38/\",\"/39/\",\"/40/\",\"\"],\"documentsEvidenceNatureOfDocument\":[\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"Internal\",\"Internal\",\"External\",\"External\",\"External\",\"External\",\"External\",\"External\",\"Link\",\"\"],\"documentsEvidenceProvider\":[\"Gold Standard\",\"Gold Standard\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"CDM\",\"CDM\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Earthood\",\"Earthood\",\"Earthood\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Project Developer\",\"Gold Standard\",\"\",\"\"],\"farFindingId\":[\"FAR 1\",\"FAR 2\"],\"farSectionReference\":[\"4.4\",\"4.4\"],\"farDescription\":[\"The developer shall estimate the energy usage attributable to the use of digital monitoring and reporting infrastructure attributable to the project activity conservatively and account these emissions as project emissions to estimate net emission reductions.\",\"The developer shall document data security protocols including user authentication and authorization frameworks and compliance with GDPR and local data protection regulations.\"],\"farProjectParticipantResponse\":[\"ATEC will quantify energy use attributable to digital monitoring/reporting infrastructure and deduct as project emissions. Components include AWS-hosted services, Guardian/Hedera blockchain usage, and device-side telemetry electronics. Method & data sources include cloud kWh from provider reports with regional grid EF; blockchain tx energy; telemetry wattage × hours × active devices; add PE_dMRV,y to project emissions and deduct from net ERs; apply conservative assumptions and maintain audit trail (AWS invoices, Hedera logs, bench tests).\",\"ATEC implements best practices for data security: MFA enforced across tools; access rights via verification; prompt deactivation of inactive accounts; secure shared storage; AWS hosting with strict controls: IP-whitelisted SSH access, non-public databases accessed only via AWS services, SSL certificates, encrypted MQTT and data exchanges (TLS), database transaction logging for traceability, monitoring and investigation.\"],\"farResponseDate\":[\"10/09/2025\",\"10/09/2025\"],\"farStatus\":[\"OPEN (initially)\",\"OPEN (initially)\"],\"farClosureNarrative\":[\"VVB reviewed evidence (Azure emission data for Guardian service across 418 tenants ~0.75 kgCO2e/tenant/year). Approach acceptable and conservative; PD committed to maintaining audit trail and sharing AWS invoices/Hedera logs/bench tests. Initially marked OPEN pending evidence.\",\"VVB reviewed security protocols and IoT workflow authentication diagram. Strong safeguards described; noted lack of formal GDPR certification and requested clarification. Initially marked OPEN pending final confirmation/update.\"],\"farDocumentationProvided\":[\"Azure emission data: Email screenshot on Azure’s emissions data.png\",\"Workflow Diagram: IoT authentication workflow diagram.png\",\"Methodology: 431_V1.1_EE_ICS_Methodology-for-Metered-and-Measured-Energy-Cooking-Devices.pdf\"],\"clFindingId\":[\"CL#01\",\"CL ID 02\"],\"clSectionReference\":[\"4.7\",\"4.3\"],\"clDescription\":[\"Clarifications raised in emission reduction parameter justification and leakage/schema values. (CL#01 covers items resolved/updated including SEC defaults, leakage placeholder, rural stove usage baseline value, non-CO2 factors, and TDL updates.)\",\"Project Developer requested to provide detailed technology and monitoring system description: metering system capture/transmission/storage/backup and calculation utilization; calibration & maintenance requirements of sensors; QA/QC procedures; data security measures and access controls at ATEC and Guardian platform.\"],\"clProjectParticipantResponse\":[\"PD provided MR + ER tool updates and supporting documents for CL1–CL5. Explained SEC parameters applied per methodology defaults and VPA-DD; leakage under Option 2 is 0 and schema placeholder values would be corrected; baseline stove usage value justified for rural BoP population; non-CO2 factors issue resolved by applying conservative zero; TDL updated to latest 10.06% for 2023–24 and schema updated.\",\"PD provided detailed documentation on IoT capture and aggregation, transmission to central database, AWS storage/backups, QA/QC and outlier controls, authentication/authorization measures, encryption, and access controls.\"],\"clResponseDate\":[\"16/10/2025\",\"10/09/2025\"],\"clStatus\":[\"CLOSED\",\"OPEN then CLOSED after schema updates\"],\"clClosureNarrative\":[\"VVB confirmed updates: CL1 CLOSED (SEC defaults acceptable); CL2 leakage placeholder and 0.95 factor clarified and schema updated → closed; CL3 rural stove baseline value accepted consistent with prior verified MR → closed; CL4 non-CO2 factors not substantiated → PD applied zero conservatively and schema updated → closed; CL5 TDL updated to 10.06% and schema updated → closed. CL#01 CLOSED.\",\"VVB reviewed monitoring system and security clarifications and supporting documents; accepted monitoring architecture and QA/QC procedures and confirmed updates in MR schema.\"],\"clDocumentationProvided\":[\"Monitoring Report: GS11817_MR VPA02_Bangladesh (17/08/25).docx\",\"ER tool: UPDATED_GS11817_MECD_ER_verification-calculation-tool_BD.xlsx\",\"World Bank Report: clean cooking technologies in Bangladesh.pdf\",\"IPCC data reference (provided but later found insufficient for non-CO2 EF)\",\"Power Division system loss statistics 2023–24.pdf\",\"System documentation on IoT capture/transmission/storage/backup\",\"Authentication workflow documentation\",\"AWS security and access policy extracts\"],\"carFindingId\":[\"CAR ID 01\"],\"carSectionReference\":[\"4.7.2 & 4.7.3\"],\"carDescription\":[\"Corrective action requested regarding inconsistencies in monitored parameter reporting and baseline/project calculation elements requiring correction and updated evidence alignment.\"],\"carProjectParticipantResponse\":[\"Project submitted revised reporting, corrected tables/calculations and provided supporting evidence for corrected baseline/project calculations.\"],\"carResponseDate\":[\"03/11/2025\"],\"carStatus\":[\"Closed\"],\"carClosureNarrative\":[\"VVB reviewed corrected documentation and evidence and confirmed CAR01 is satisfactorily addressed and closed.\"],\"carDocumentationProvided\":[\"Corrected monitoring tables\",\"Updated calculation evidence\",\"Revised MR / schema excerpts\"],\"findingsGeneralNarrative\":\"Findings include GS FARs for digital monitoring infrastructure emissions and data security protocols, and CLs for emission reduction parameter justification, leakage schema placeholders, baseline fuel mix justification, non-CO2 emission factors, and TDL updates. Several findings required schema updates on Guardian and were subsequently closed after PD confirmation and VVB re-check.\",\"policyId\":\"695b6ae90ea0fa317cdc01c4\",\"guardianVersion\":\"3.3.0-rc\",\"@context\":[\"ipfs://QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66\"],\"id\":\"urn:uuid:2d582164-d6bb-4176-bd5f-723090a9cc3b\",\"type\":\"d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0\"}],\"proof\":{\"type\":\"Ed25519Signature2018\",\"created\":\"2026-01-05T08:18:23Z\",\"verificationMethod\":\"did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842#did-root-key\",\"proofPurpose\":\"assertionMethod\",\"jws\":\"eyJhbGciOiJFZERTQSIsImI2NCI6ZmFsc2UsImNyaXQiOlsiYjY0Il19..FoacwpAOB4Kb3LmeVEpSKCgTSvElNQXI6-jSYnSrtC3ScvqagL2romrehEu486-AsG_SonCprDL0Zy_SEsQwDg\"}}"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 11,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmRLDFo6GhxCjtfB6WmQMt6jn3sp7TMVwwunnoR6Dnqp66",
+                "type": "d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0"
+            },
+            "_id": "695b75f8b53db5f7a687b1c9"
+        }
+    ],
+    "row": {
+        "id": "695b75d1bab707658ab95930",
+        "consensusTimestamp": "1767601105.625149000",
+        "topicId": "0.0.7561138",
+        "status": "LOADED",
+        "lastUpdate": 1767601656037,
+        "message": "eyJpZCI6IjVhNjU3MTcwLTMzNmUtNDUwNS05NWNhLTAwMjNjMzllMDdkZiIsInN0YXR1cyI6IklTU1VFIiwidHlwZSI6IlZDLURvY3VtZW50IiwiYWN0aW9uIjoiY3JlYXRlLXZjLWRvY3VtZW50IiwibGFuZyI6ImVuLVVTIiwiaXNzdWVyIjoiZGlkOmhlZGVyYTp0ZXN0bmV0Okh3TW9QZHE3dURqUFJXQ3FzcUpCV1RydDI0a0JiNk1ScjN2QnQ1TTRFWW5mXzAuMC41OTIyODQyIiwicmVsYXRpb25zaGlwcyI6WyIxNzY3NTk5NDMwLjg0MTE0MTEzMSJdLCJlbmNvZGVkRGF0YSI6ZmFsc2UsImRvY3VtZW50U3RhdHVzIjoiTkVXIiwiZ3VhcmRpYW5WZXJzaW9uIjoiMy4zLjAtcmMiLCJ0YWciOiJzYXZlX3ZlcmlmaWNhdGlvbl9yZXBvcnRfaGVkZXJhIiwiZW50aXR5VHlwZSI6InZlcmlmaWNhdGlvbl9yZXBvcnQiLCJvcHRpb24iOnsic3RhdHVzIjoiU3VibWl0dGVkIn0sImNpZCI6IlFtYkpkTThlQWJrOEU2MzFTVVI0SGF4bUVOOFVkaWp2UlVKTmY1b1dFZDVUTksiLCJ1cmkiOiJpcGZzOi8vUW1iSmRNOGVBYms4RTYzMVNVUjRIYXhtRU44VWRpanZSVUpOZjVvV0VkNVROSyJ9",
+        "sequenceNumber": 11,
+        "owner": "0.0.6171061",
+        "chunkId": "1767601101.949974083",
+        "chunkNumber": 1,
+        "chunkTotal": 1,
+        "type": "Message",
+        "data": "{\"id\":\"5a657170-336e-4505-95ca-0023c39e07df\",\"status\":\"ISSUE\",\"type\":\"VC-Document\",\"action\":\"create-vc-document\",\"lang\":\"en-US\",\"issuer\":\"did:hedera:testnet:HwMoPdq7uDjPRWCqsqJBWTrt24kBb6MRr3vBt5M4EYnf_0.0.5922842\",\"relationships\":[\"1767599430.841141131\"],\"encodedData\":false,\"documentStatus\":\"NEW\",\"guardianVersion\":\"3.3.0-rc\",\"tag\":\"save_verification_report_hedera\",\"entityType\":\"verification_report\",\"option\":{\"status\":\"Submitted\"},\"cid\":\"QmbJdM8eAbk8E631SUR4HaxmEN8UdijvRUJNf5oWEd5TNK\",\"uri\":\"ipfs://QmbJdM8eAbk8E631SUR4HaxmEN8UdijvRUJNf5oWEd5TNK\"}",
+        "priorityDate": null,
+        "priorityStatus": "Finished",
+        "priorityStatusDate": "2025-07-03T16:10:48.373Z",
+        "priorityTimestamp": 1751559047593
+    },
+    "schema": {
+        "$id": "#d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0",
+        "$comment": "{ \"@id\": \"schema:d5432ec4-cade-4f14-975b-86ca289a0885#d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0\", \"term\": \"d5432ec4-cade-4f14-975b-86ca289a0885&1.0.0\" }",
+        "title": "VVB Verification Report",
+        "description": "",
+        "type": "object",
+        "properties": {
+            "@context": {
+                "oneOf": [
+                    {
+                        "type": "string"
+                    },
+                    {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "readOnly": true
+            },
+            "type": {
+                "oneOf": [
+                    {
+                        "type": "string"
+                    },
+                    {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                ],
+                "readOnly": true
+            },
+            "id": {
+                "type": "string",
+                "readOnly": true
+            },
+            "gs_id": {
+                "title": "GS ID",
+                "description": "GS ID",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"gs_id\",\"@id\":\"https://www.schema.org/text\",\"property\":\"ActivityImpactModule.id\",\"orderPosition\":0}"
+            },
+            "policyId": {
+                "title": "Policy Id",
+                "description": "Policy Id",
+                "readOnly": true,
+                "type": "string",
+                "$comment": "{\"term\":\"policyId\",\"@id\":\"https://www.schema.org/text\"}"
+            },
+            "ref": {
+                "title": "Relationships",
+                "description": "Relationships",
+                "readOnly": true,
+                "type": "string",
+                "$comment": "{\"term\":\"ref\",\"@id\":\"https://www.schema.org/text\"}"
+            },
+            "guardianVersion": {
+                "title": "Guardian Version",
+                "description": "Guardian Version",
+                "readOnly": true,
+                "type": "string",
+                "$comment": "{\"term\":\"guardianVersion\",\"@id\":\"https://www.schema.org/text\"}"
+            },
+            "vvb_vr_key_project_information": {
+                "title": "Key Project Information",
+                "description": "KEY PROJECT INFORMATION",
+                "readOnly": false,
+                "$ref": "#aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0",
+                "$comment": "{\"term\":\"vvb_vr_key_project_information\",\"@id\":\"schema:d5432ec4-cade-4f14-975b-86ca289a0885#aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0\",\"orderPosition\":1}"
+            },
+            "purposeOfVpa": {
+                "title": "Executive Summary: Purpose of VPA",
+                "description": "PURPOSE OF VPA",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"purposeOfVpa\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":2}"
+            },
+            "scopeOfVerification": {
+                "title": "Executive Summary: Scope of Verification",
+                "description": "SCOPE OF VERIFICATION",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"scopeOfVerification\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":3}"
+            },
+            "verificationProcess": {
+                "title": "Executive Summary: Verification Process",
+                "description": "VERIFICATION PROCESS",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"verificationProcess\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":4}"
+            },
+            "conclusion": {
+                "title": "Executive Summary: Conclusion",
+                "description": "CONCLUSION",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"conclusion\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":5}"
+            },
+            "verificationTeamMembers": {
+                "title": "Team / Reviewer / Approver: Verification Team Members",
+                "description": "Verification team member(s)",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"verificationTeamMembers\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":6}"
+            },
+            "technicalReviewersAndApprovers": {
+                "title": "Team / Reviewer / Approver: Technical Reviewers and Approvers",
+                "description": "Technical reviewer(s) and approver(s) of the verification report",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"technicalReviewersAndApprovers\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":7}"
+            },
+            "competenceOfAssessmentTeam": {
+                "title": "Competence of the Assessment Team",
+                "description": "COMPETENCE OF THE ASSESSMENT TEAM",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"competenceOfAssessmentTeam\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":8}"
+            },
+            "deskReviewPlanning": {
+                "title": "Means of Verification: Desk Review / Planning",
+                "description": "Desk review / Planning",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"deskReviewPlanning\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":9}"
+            },
+            "onSiteInspection": {
+                "title": "Means of Verification: On-site Inspection",
+                "description": "On-site inspection (include remote inspection/interviews details if applicable).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"onSiteInspection\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":10}"
+            },
+            "remoteAuditIfApplicable": {
+                "title": "Means of Verification: Remote Audit (if applicable)",
+                "description": "Remote audit (if applicable)",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"remoteAuditIfApplicable\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":11}"
+            },
+            "samplingApproach": {
+                "title": "Means of Verification: Sampling Approach",
+                "description": "Sampling approach (CME sampling + VVB sampling).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"samplingApproach\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":12}"
+            },
+            "generalAssessment": {
+                "title": "Verification Assessment: General",
+                "description": "General verification assessment narrative (Means of Verification / Findings / Conclusion).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"generalAssessment\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":13}"
+            },
+            "keyProjectInformationAssessment": {
+                "title": "Verification Assessment: Key Project Information",
+                "description": "Key project information assessment narrative (Means of Verification / Findings / Conclusion).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"keyProjectInformationAssessment\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":14}"
+            },
+            "descriptionOfProject": {
+                "title": "Verification Assessment: Description of Project",
+                "description": "Description of project assessment narrative (Means of Verification / Findings / Conclusion).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"descriptionOfProject\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":15}"
+            },
+            "remainingForwardActionRequests": {
+                "title": "Verification Assessment: Remaining Forward Action Requests",
+                "description": "Remaining forward action requests for validation and/or previous verification.",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"remainingForwardActionRequests\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":16}"
+            },
+            "postDesignChangesIfApplicable": {
+                "title": "Verification Assessment: Post Design Changes (if applicable)",
+                "description": "Post design changes (temporary deviations, corrections, start date changes, permanent changes, changes to VPA design).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"postDesignChangesIfApplicable\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":17}"
+            },
+            "monitoringSystemAndSamplingPlan": {
+                "title": "Verification Assessment: Monitoring System and Sampling Plan",
+                "description": "Description of monitoring system and the sampling plan (Means of Verification / Findings / Conclusion).",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"monitoringSystemAndSamplingPlan\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":18}"
+            },
+            "emission_reduction": {
+                "title": "Emission Reduction",
+                "description": "Emission Reduction",
+                "readOnly": false,
+                "$ref": "#e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0",
+                "$comment": "{\"term\":\"emission_reduction\",\"@id\":\"schema:d5432ec4-cade-4f14-975b-86ca289a0885#e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0\",\"orderPosition\":19}"
+            },
+            "internalQualityControl": {
+                "title": "Internal Quality Control",
+                "description": "INTERNAL QUALITY CONTROL",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"internalQualityControl\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":20}"
+            },
+            "verificationOpinionAndReport": {
+                "title": "Verification Opinion and Report",
+                "description": "VERIFICATION OPINION AND REPORT (narrative)",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"verificationOpinionAndReport\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":21}"
+            },
+            "verifiedGhgDuration": {
+                "title": "Verified GHG: Duration",
+                "description": "Duration (start date – end date)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"verifiedGhgDuration\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":22}"
+            },
+            "verifiedGhgBaselineEmissions": {
+                "title": "Verified GHG: Baseline GHG Emissions (tCO2e)",
+                "description": "Baseline emissions values",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "$comment": "{\"term\":\"verifiedGhgBaselineEmissions\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":23}"
+            },
+            "verifiedGhgProjectEmissions": {
+                "title": "Verified GHG: Project GHG Emissions (tCO2e)",
+                "description": "Project emissions values",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "$comment": "{\"term\":\"verifiedGhgProjectEmissions\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":24}"
+            },
+            "verifiedGhgEmissionReductions": {
+                "title": "Verified GHG: Verified Emission Reductions / Removals (tCO2e)",
+                "description": "Verified ER/removal values",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "$comment": "{\"term\":\"verifiedGhgEmissionReductions\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":25}"
+            },
+            "verifiedGhgUnit": {
+                "title": "Verified GHG: Unit",
+                "description": "Unit label (e.g., tCO2e/VERs)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"verifiedGhgUnit\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":26}"
+            },
+            "abbreviationsSNo": {
+                "title": "Abbreviations: S.No",
+                "description": "Serial numbers",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "$comment": "{\"term\":\"abbreviationsSNo\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":27}"
+            },
+            "abbreviationsAbbreviation": {
+                "title": "Abbreviations: Abbreviation",
+                "description": "Abbreviation values",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"abbreviationsAbbreviation\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":28}"
+            },
+            "abbreviationsFullText": {
+                "title": "Abbreviations: Full Text",
+                "description": "Full form / meaning",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"abbreviationsFullText\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":29}"
+            },
+            "competenceStatementName": {
+                "title": "Competence Statements: Name",
+                "description": "Person name",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementName\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":30}"
+            },
+            "competenceStatementEducation": {
+                "title": "Competence Statements: Education",
+                "description": "Education details",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementEducation\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":31}"
+            },
+            "competenceStatementExperience": {
+                "title": "Competence Statements: Experience",
+                "description": "Experience duration/details",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementExperience\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":32}"
+            },
+            "competenceStatementField": {
+                "title": "Competence Statements: Field",
+                "description": "Field/discipline",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementField\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":33}"
+            },
+            "competenceStatementApprovedRoles": {
+                "title": "Competence Statements: Approved Roles",
+                "description": "Roles matrix / approved roles",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementApprovedRoles\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":34}"
+            },
+            "competenceStatementReviewedBy": {
+                "title": "Competence Statements: Reviewed by",
+                "description": "Reviewer name",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementReviewedBy\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":35}"
+            },
+            "competenceStatementReviewedDate": {
+                "title": "Competence Statements: Reviewed date",
+                "description": "Reviewed date",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementReviewedDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":36}"
+            },
+            "competenceStatementApprovedBy": {
+                "title": "Competence Statements: Approved by",
+                "description": "Approver name",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementApprovedBy\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":37}"
+            },
+            "competenceStatementApprovedDate": {
+                "title": "Competence Statements: Approved date",
+                "description": "Approved date",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"competenceStatementApprovedDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":38}"
+            },
+            "documentsEvidenceSNo": {
+                "title": "Documents/Evidence: S.No",
+                "description": "Serial numbers",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "number"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceSNo\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":39}"
+            },
+            "documentsEvidenceAuthor": {
+                "title": "Documents/Evidence: Author",
+                "description": "Author/issuer",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceAuthor\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":40}"
+            },
+            "documentsEvidenceTitle": {
+                "title": "Documents/Evidence: Title",
+                "description": "Document title",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceTitle\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":41}"
+            },
+            "documentsEvidenceReference": {
+                "title": "Documents/Evidence: Reference",
+                "description": "Reference to the document (e.g., /8/)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceReference\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":42}"
+            },
+            "documentsEvidenceNatureOfDocument": {
+                "title": "Documents/Evidence: Nature of Document",
+                "description": "Nature (external/internal etc.)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceNatureOfDocument\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":43}"
+            },
+            "documentsEvidenceProvider": {
+                "title": "Documents/Evidence: Provider",
+                "description": "Document provider",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"documentsEvidenceProvider\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":44}"
+            },
+            "farFindingId": {
+                "title": "Findings (FAR): Finding ID",
+                "description": "FAR identifier (e.g., FAR 1)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farFindingId\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":45}"
+            },
+            "farSectionReference": {
+                "title": "Findings (FAR): Section Reference",
+                "description": "Related section number(s)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farSectionReference\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":46}"
+            },
+            "farDescription": {
+                "title": "Findings (FAR): Description",
+                "description": "Finding description",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farDescription\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":47}"
+            },
+            "farProjectParticipantResponse": {
+                "title": "Findings (FAR): Project participant response",
+                "description": "PD/CME response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farProjectParticipantResponse\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":48}"
+            },
+            "farResponseDate": {
+                "title": "Findings (FAR): Response Date",
+                "description": "Date of response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farResponseDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":49}"
+            },
+            "farStatus": {
+                "title": "Findings (FAR): Status",
+                "description": "Open/Closed/etc.",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farStatus\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":50}"
+            },
+            "farClosureNarrative": {
+                "title": "Findings (FAR): Closure Narrative",
+                "description": "VVB closure reasoning",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farClosureNarrative\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":51}"
+            },
+            "farDocumentationProvided": {
+                "title": "Findings (FAR): Documentation Provided",
+                "description": "Docs provided for response/closure (use comma-separated values per row)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"farDocumentationProvided\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":52}"
+            },
+            "clFindingId": {
+                "title": "Findings (CL): Finding ID",
+                "description": "CL identifier (e.g., CL#01)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clFindingId\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":53}"
+            },
+            "clSectionReference": {
+                "title": "Findings (CL): Section Reference",
+                "description": "Related section number(s)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clSectionReference\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":54}"
+            },
+            "clDescription": {
+                "title": "Findings (CL): Description",
+                "description": "Finding description",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clDescription\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":55}"
+            },
+            "clProjectParticipantResponse": {
+                "title": "Findings (CL): Project participant response",
+                "description": "PD/CME response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clProjectParticipantResponse\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":56}"
+            },
+            "clResponseDate": {
+                "title": "Findings (CL): Response Date",
+                "description": "Date of response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clResponseDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":57}"
+            },
+            "clStatus": {
+                "title": "Findings (CL): Status",
+                "description": "Open/Closed/etc.",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clStatus\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":58}"
+            },
+            "clClosureNarrative": {
+                "title": "Findings (CL): Closure Narrative",
+                "description": "VVB closure reasoning",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clClosureNarrative\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":59}"
+            },
+            "clDocumentationProvided": {
+                "title": "Findings (CL): Documentation Provided",
+                "description": "Docs provided for response/closure (use comma-separated values per row)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"clDocumentationProvided\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":60}"
+            },
+            "carFindingId": {
+                "title": "Findings (CAR): Finding ID",
+                "description": "CAR identifier",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carFindingId\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":61}"
+            },
+            "carSectionReference": {
+                "title": "Findings (CAR): Section Reference",
+                "description": "Related section number(s)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carSectionReference\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":62}"
+            },
+            "carDescription": {
+                "title": "Findings (CAR): Description",
+                "description": "Finding description",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carDescription\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":63}"
+            },
+            "carProjectParticipantResponse": {
+                "title": "Findings (CAR): Project participant response",
+                "description": "PD/CME response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carProjectParticipantResponse\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":64}"
+            },
+            "carResponseDate": {
+                "title": "Findings (CAR): Response Date",
+                "description": "Date of response",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carResponseDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":65}"
+            },
+            "carStatus": {
+                "title": "Findings (CAR): Status",
+                "description": "Open/Closed/etc.",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carStatus\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":66}"
+            },
+            "carClosureNarrative": {
+                "title": "Findings (CAR): Closure Narrative",
+                "description": "VVB closure reasoning",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carClosureNarrative\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":67}"
+            },
+            "carDocumentationProvided": {
+                "title": "Findings (CAR): Documentation Provided",
+                "description": "Docs provided for response/closure (use comma-separated values per row)",
+                "readOnly": false,
+                "type": "array",
+                "items": {
+                    "type": "string"
+                },
+                "$comment": "{\"term\":\"carDocumentationProvided\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":68}"
+            },
+            "findingsGeneralNarrative": {
+                "title": "Findings: General Narrative",
+                "description": "Any additional narrative text related to findings",
+                "readOnly": false,
+                "type": "string",
+                "$comment": "{\"term\":\"findingsGeneralNarrative\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":69}"
+            }
+        },
+        "required": [
+            "@context",
+            "type",
+            "policyId",
+            "vvb_vr_key_project_information",
+            "purposeOfVpa",
+            "scopeOfVerification",
+            "verificationProcess",
+            "conclusion"
+        ],
+        "additionalProperties": false,
+        "$defs": {
+            "#aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0": {
+                "$id": "#aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0",
+                "$comment": "{ \"@id\": \"ipfs://QmZajoisv5k7R2CaF7TR6FSG7mbQbUfHvbqdE5hCqhr5RD#aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0\", \"term\": \"aad8ed06-7513-4676-b2ae-d5291109e974&1.0.0\" }",
+                "title": "VVB Verification Key Project Information",
+                "description": "Subschema for the Verification KEY PROJECT INFORMATION table.",
+                "type": "object",
+                "properties": {
+                    "@context": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "type": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "id": {
+                        "type": "string",
+                        "readOnly": true
+                    },
+                    "projectTitle": {
+                        "title": "Title of the GS4GG Project",
+                        "description": "Title of the GS4GG Project",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"projectTitle\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":0}"
+                    },
+                    "policyId": {
+                        "title": "Policy Id",
+                        "description": "Policy Id",
+                        "readOnly": true,
+                        "type": "string",
+                        "$comment": "{\"term\":\"policyId\",\"@id\":\"https://www.schema.org/text\"}"
+                    },
+                    "ref": {
+                        "title": "Relationships",
+                        "description": "Relationships",
+                        "readOnly": true,
+                        "type": "string",
+                        "$comment": "{\"term\":\"ref\",\"@id\":\"https://www.schema.org/text\"}"
+                    },
+                    "guardianVersion": {
+                        "title": "Guardian Version",
+                        "description": "Guardian Version",
+                        "readOnly": true,
+                        "type": "string",
+                        "$comment": "{\"term\":\"guardianVersion\",\"@id\":\"https://www.schema.org/text\"}"
+                    },
+                    "gsId": {
+                        "title": "GS ID of Project",
+                        "description": "GS ID of Project",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"gsId\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":1}"
+                    },
+                    "verificationReportVersion": {
+                        "title": "Verification & Certification Report Version",
+                        "description": "Version number of the verification and certification report",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"verificationReportVersion\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":2}"
+                    },
+                    "verificationReportCompletionDate": {
+                        "title": "Verification & Certification Report Completion Date",
+                        "description": "Completion date of the verification and certification report",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"verificationReportCompletionDate\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":3}"
+                    },
+                    "monitoringPeriodNumberAndDuration": {
+                        "title": "Monitoring Period Number and Duration",
+                        "description": "Monitoring period number and duration under verification (include both dates)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"monitoringPeriodNumberAndDuration\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":4}"
+                    },
+                    "monitoringReportVersion": {
+                        "title": "Monitoring Report Version",
+                        "description": "Version number of the monitoring report (e.g., MR Report: Version X, date)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"monitoringReportVersion\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":5}"
+                    },
+                    "monitoringReportSchemaVersion": {
+                        "title": "Monitoring Report Schema Version",
+                        "description": "Version number of the monitoring report schema",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"monitoringReportSchemaVersion\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":6}"
+                    },
+                    "cme": {
+                        "title": "Coordinating / Managing Entity (CME)",
+                        "description": "Coordinating/managing entity (CME)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"cme\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":7}"
+                    },
+                    "projectRepresentatives": {
+                        "title": "Project Representative(s)",
+                        "description": "Project representative(s)",
+                        "readOnly": false,
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "$comment": "{\"term\":\"projectRepresentatives\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":8}"
+                    },
+                    "hostCountry": {
+                        "title": "Host Country",
+                        "description": "Host country",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"hostCountry\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":9}"
+                    },
+                    "appliedMethodologiesAndStandardizedBaselines": {
+                        "title": "Applied Methodologies and Standardized Baselines",
+                        "description": "Applied methodologies and standardized baselines (with version)",
+                        "readOnly": false,
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "$comment": "{\"term\":\"appliedMethodologiesAndStandardizedBaselines\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":10}"
+                    },
+                    "activityRequirementsApplied": {
+                        "title": "Activity Requirements Applied",
+                        "description": "Activity requirements applied",
+                        "readOnly": false,
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "$comment": "{\"term\":\"activityRequirementsApplied\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":11}"
+                    },
+                    "mandatorySectoralScopes": {
+                        "title": "Mandatory Sectoral Scopes",
+                        "description": "Mandatory sectoral scopes",
+                        "readOnly": false,
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "$comment": "{\"term\":\"mandatorySectoralScopes\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":12}"
+                    },
+                    "productRequirementsApplied": {
+                        "title": "Product Requirements Applied",
+                        "description": "Product requirements applied",
+                        "readOnly": false,
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        },
+                        "$comment": "{\"term\":\"productRequirementsApplied\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":13}"
+                    },
+                    "emissionReductionsPeriod": {
+                        "title": "Emission Reductions Period",
+                        "description": "Emission reductions period (start date - end date)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"emissionReductionsPeriod\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":14}"
+                    },
+                    "amountsAchieved": {
+                        "title": "Amounts Achieved / Units-Products / GS VERs (tCO2e)",
+                        "description": "Paste the table content for Amounts Achieved / Units-Products / GS VERs (tCO2e)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"amountsAchieved\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":15}"
+                    },
+                    "amountsAchievedUnit": {
+                        "title": "Amounts Achieved Unit",
+                        "description": "Unit for amounts achieved (e.g., GS VERs, tCO2e/VERs, etc.)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"amountsAchievedUnit\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":16}"
+                    },
+                    "vvbName": {
+                        "title": "VVB Name",
+                        "description": "Gold Standard approved auditor / VVB name",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"vvbName\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":17}"
+                    },
+                    "vvbIdOrCode": {
+                        "title": "VVB ID / Code",
+                        "description": "VVB ID or code (e.g., E-0066)",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"vvbIdOrCode\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":18}"
+                    },
+                    "approverName": {
+                        "title": "Approver Name",
+                        "description": "Name of the approver of the verification and certification report",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"approverName\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":19}"
+                    },
+                    "approverPosition": {
+                        "title": "Approver Position",
+                        "description": "Position/title of the approver",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"approverPosition\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":20}"
+                    },
+                    "approverSignature": {
+                        "title": "Approver Signature",
+                        "description": "Signature of the approver of the verification and certification report",
+                        "readOnly": false,
+                        "type": "string",
+                        "$comment": "{\"term\":\"approverSignature\",\"@id\":\"https://www.schema.org/text\",\"orderPosition\":21}"
+                    }
+                },
+                "required": [
+                    "@context",
+                    "type",
+                    "projectTitle",
+                    "policyId",
+                    "gsId",
+                    "verificationReportVersion",
+                    "verificationReportCompletionDate",
+                    "monitoringPeriodNumberAndDuration",
+                    "monitoringReportVersion",
+                    "monitoringReportSchemaVersion",
+                    "cme",
+                    "hostCountry",
+                    "vvbName"
+                ],
+                "additionalProperties": false
+            },
+            "#e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0": {
+                "$id": "#e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0",
+                "$comment": "{ \"@id\": \"ipfs://QmXSy7vEAwK5QmYrKrVLTQRi4Dt38RLhfL5PBw72kxnBYj#e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0\", \"term\": \"e67ae52e-6c83-48ff-94b7-f93a7e1cf04c&1.0.0\" }",
+                "title": "Emission Reductions (Verification Report)",
+                "description": "Emission Reductions (Verification Report)",
+                "type": "object",
+                "properties": {
+                    "@context": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "type": {
+                        "oneOf": [
+                            {
+                                "type": "string"
+                            },
+                            {
+                                "type": "array",
+                                "items": {
+                                    "type": "string"
+                                }
+                            }
+                        ],
+                        "readOnly": true
+                    },
+                    "id": {
+                        "type": "string",
+                        "readOnly": true
+                    },
+                    "ER_y": {
+                        "title": "What are the emission reductions in the specified monitoring period?",
+                        "description": "What are the emission reductions in the specified monitoring period?",
+                        "readOnly": false,
+                        "type": "number",
+                        "$comment": "{\"term\":\"ER_y\",\"@id\":\"https://www.schema.org/text\",\"property\":\"ImpactClaim.quantity\",\"orderPosition\":0}"
+                    }
+                },
+                "required": [
+                    "@context",
+                    "type"
+                ],
+                "additionalProperties": false
+            }
+        }
+    },
+    "formulasData": null
+}
