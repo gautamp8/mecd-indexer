@@ -47,7 +47,7 @@ const data = {
     },
     {
       title: "Hedera Policy",
-      url: `https://hashscan.io/testnet/topic/1767599197.624837133`,
+      url: "https://indexer.guardianservice.app/policies/1767599197.624837133",
       icon: IconExternalLink,
     },
     { title: "Contact", url: "mailto:gautam@carbonmarketshq.com", icon: IconMail },

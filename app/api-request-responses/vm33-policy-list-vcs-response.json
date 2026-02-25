@@ -1,0 +1,435 @@
+{
+    "items": [
+        {
+            "id": "697ccc5774709162425e8673",
+            "lastUpdate": 1769792019292,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769785692.303706000",
+            "owner": "0.0.9273090",
+            "uuid": "bf86af7a-a947-4461-93f3-388dd5ec06f8",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769785494.210847306",
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_auto_hedera",
+                "startMessage": null,
+                "entityType": "project",
+                "option": {
+                    "status": "Waiting to be Added"
+                }
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769785692.303706000|bf86af7a-a947-4461-93f3-388dd5ec06f8|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_auto_hedera|project|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|0|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:d91a2976-918a-4468-8f44-bff81061112a|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413235,
+            "files": [
+                "Qme5Bim7b3h5it8AE86FrnBaRKaipQyn9rXPSAMWSZtjfJ"
+            ],
+            "documents": [
+                "697ce2136dff9c5e69f514cf"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 13,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "697ccc5774709162425e8672",
+            "lastUpdate": 1769872859133,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769785494.210847306",
+            "owner": "0.0.9273090",
+            "uuid": "1ce7e830-b7ce-467d-8c09-e3da9109b429",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_hedera",
+                "startMessage": null,
+                "entityType": "project_form",
+                "option": {}
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769785494.210847306|1ce7e830-b7ce-467d-8c09-e3da9109b429|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_hedera|project_form|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:adea619d-64b7-42a5-8d64-aec21412cab4|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413197,
+            "files": [
+                "QmVWiut5CygWCUXHrLGNtTrTU5WhHrUwLbREkaB8PD2UkP"
+            ],
+            "documents": [
+                "697cf00c74709162425e86ba"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 12,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "69790bee169d4c367971cdd2",
+            "lastUpdate": 1769540590226,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769537783.332796270",
+            "owner": "0.0.9212463",
+            "uuid": "d43108ca-8ae5-41d3-a812-8d50749be6b1",
+            "status": "REVOKE",
+            "statusReason": "Document Revoked",
+            "type": "VC-Document",
+            "action": "revoke-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": null,
+                "relationships": null,
+                "documentStatus": null,
+                "encodedData": false,
+                "tag": null,
+                "startMessage": null,
+                "entityType": null,
+                "option": null
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9212463|1769537783.332796270|d43108ca-8ae5-41d3-a812-8d50749be6b1|REVOKE|VC-Document|en-US||1768954927.914654000",
+                "policyId": "1768954927.914654000"
+            },
+            "analyticsUpdate": 1771891263009,
+            "files": [],
+            "documents": [],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 11,
+            "loaded": true
+        },
+        {
+            "id": "6978fe0d74709162425e859a",
+            "lastUpdate": 1769537037836,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769536981.544577890",
+            "owner": "0.0.9273090",
+            "uuid": "d43108ca-8ae5-41d3-a812-8d50749be6b1",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769536768.162366530",
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_auto_hedera",
+                "startMessage": null,
+                "entityType": "project",
+                "option": {
+                    "status": "Waiting to be Added"
+                }
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769536981.544577890|d43108ca-8ae5-41d3-a812-8d50749be6b1|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_auto_hedera|project|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|0|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:c1946c61-1921-4990-804a-7badec59d82d|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413160,
+            "files": [
+                "QmfGcDVgvRSpyz9YLeW2ALiDcRSeMC6fD8R939GXZtyZXk"
+            ],
+            "documents": [
+                "6978fe0d74709162425e8591"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 10,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "6978fe0774709162425e857c",
+            "lastUpdate": 1769796300334,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769536768.162366530",
+            "owner": "0.0.9273090",
+            "uuid": "3e340fc8-f29e-433c-8a83-06eda26b74b1",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_hedera",
+                "startMessage": null,
+                "entityType": "project_form",
+                "option": {}
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769536768.162366530|3e340fc8-f29e-433c-8a83-06eda26b74b1|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_hedera|project_form|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:922ee23f-cfb0-4601-a5f3-7e7ffc86108d|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413125,
+            "files": [
+                "Qmd5DKa9UZxPbTM4RhvuyinQWZK9ystUDLPpDkErWTrvSv"
+            ],
+            "documents": [
+                "697cf00474709162425e86ae"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 9,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "6978fddd169d4c367971cdce",
+            "lastUpdate": 1769536989187,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769536642.102279945",
+            "owner": "0.0.9212463",
+            "uuid": "33b440b7-646c-412c-939e-e1f14035ddab",
+            "status": "REVOKE",
+            "statusReason": "Document Revoked",
+            "type": "VC-Document",
+            "action": "revoke-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": null,
+                "relationships": null,
+                "documentStatus": null,
+                "encodedData": false,
+                "tag": null,
+                "startMessage": null,
+                "entityType": null,
+                "option": null
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9212463|1769536642.102279945|33b440b7-646c-412c-939e-e1f14035ddab|REVOKE|VC-Document|en-US||1768954927.914654000",
+                "policyId": "1768954927.914654000"
+            },
+            "analyticsUpdate": 1771891262956,
+            "files": [],
+            "documents": [],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 8,
+            "loaded": true
+        },
+        {
+            "id": "6978fe0c74709162425e8586",
+            "lastUpdate": 1769537036771,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769535838.154727800",
+            "owner": "0.0.9273090",
+            "uuid": "33b440b7-646c-412c-939e-e1f14035ddab",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769535645.334994186",
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_auto_hedera",
+                "startMessage": null,
+                "entityType": "project",
+                "option": {
+                    "status": "Waiting to be Added"
+                }
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769535838.154727800|33b440b7-646c-412c-939e-e1f14035ddab|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_auto_hedera|project|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|0|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:85e32ceb-eff5-4030-881e-a4d1eac964eb|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413094,
+            "files": [
+                "QmXaCrL92UPaNv2S1oGjCQJywFMSpqyZWGKn6Rec77udib"
+            ],
+            "documents": [
+                "6978fe0c74709162425e857d"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 7,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "6978fe0d74709162425e8590",
+            "lastUpdate": 1769537037653,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769535645.334994186",
+            "owner": "0.0.9273090",
+            "uuid": "5b25db82-109e-42e0-9b76-1b2d4c0a4105",
+            "status": "ISSUE",
+            "type": "VC-Document",
+            "action": "create-vc-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": "did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967",
+                "relationships": [
+                    "1769527026.680073449"
+                ],
+                "documentStatus": "NEW",
+                "encodedData": false,
+                "tag": "save_project_hedera",
+                "startMessage": null,
+                "entityType": "project_form",
+                "option": {}
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9273090|1769535645.334994186|5b25db82-109e-42e0-9b76-1b2d4c0a4105|ISSUE|VC-Document|en-US||did:hedera:mainnet:DHNYizGsDcuQoUgKnavk43Y1KRtyPnrVVtfwgDxuwGXP_0.0.10245967|NEW|save_project_hedera|project_form|1768954927.914654000|ALLCOT BLUE CARBON MANGROVE PROJECT IN SENEGAL (ABC Mangrove Senegal)|cddfe31e-068a-a245-5a35-977997223d22|CCB v3.0 & VCS v4.4|[object Object]|696f92112a75f6d261a111d3|3.3.0-rc|ipfs://QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf|urn:uuid:3e5912f4-e9ab-43e8-96af-4f710c6c7c04|236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0|Project Description (Auto)",
+                "policyId": "1768954927.914654000",
+                "schemaId": "1768947761.004355000",
+                "schemaName": "Project Description (Auto)"
+            },
+            "analyticsUpdate": 1771952413064,
+            "files": [
+                "QmXW1GfboDiC5566pJyThvoRyWUnUt6N88SQ3DUdgKsS2j"
+            ],
+            "documents": [
+                "6978fe0d74709162425e8587"
+            ],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 6,
+            "loaded": true,
+            "parsedContextId": {
+                "context": "QmXjuhBiRy3etjpQVuHTpWuUSy4bRHYzNCCUPjRBZEHzKf",
+                "type": "236623ca-c58c-4610-a5ce-39528a299d1e&1.0.0"
+            }
+        },
+        {
+            "id": "6978fddd169d4c367971cdcd",
+            "lastUpdate": 1769536989185,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769535297.757294000",
+            "owner": "0.0.9212463",
+            "uuid": "a0acfb66-9035-4dc6-9066-52014217a29c",
+            "status": "REVOKE",
+            "statusReason": "Document Revoked",
+            "type": "VC-Document",
+            "action": "revoke-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": null,
+                "relationships": null,
+                "documentStatus": null,
+                "encodedData": false,
+                "tag": null,
+                "startMessage": null,
+                "entityType": null,
+                "option": null
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9212463|1769535297.757294000|a0acfb66-9035-4dc6-9066-52014217a29c|REVOKE|VC-Document|en-US||1768954927.914654000",
+                "policyId": "1768954927.914654000"
+            },
+            "analyticsUpdate": 1771891262889,
+            "files": [],
+            "documents": [],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 5,
+            "loaded": true
+        },
+        {
+            "id": "6978fddd169d4c367971cdcc",
+            "lastUpdate": 1769536989177,
+            "topicId": "0.0.10247548",
+            "consensusTimestamp": "1769535293.487667000",
+            "owner": "0.0.9212463",
+            "uuid": "a0acfb66-9035-4dc6-9066-52014217a29c",
+            "status": "REVOKE",
+            "statusReason": "Document Revoked",
+            "type": "VC-Document",
+            "action": "revoke-document",
+            "lang": "en-US",
+            "responseType": "str",
+            "options": {
+                "issuer": null,
+                "relationships": null,
+                "documentStatus": null,
+                "encodedData": false,
+                "tag": null,
+                "startMessage": null,
+                "entityType": null,
+                "option": null
+            },
+            "analytics": {
+                "textSearch": "0.0.10247548|0.0.9212463|1769535293.487667000|a0acfb66-9035-4dc6-9066-52014217a29c|REVOKE|VC-Document|en-US||1768954927.914654000",
+                "policyId": "1768954927.914654000"
+            },
+            "analyticsUpdate": 1771891262889,
+            "files": [],
+            "documents": [],
+            "topics": [],
+            "tokens": [],
+            "sequenceNumber": 4,
+            "loaded": true
+        }
+    ],
+    "pageIndex": 0,
+    "pageSize": 10,
+    "total": 12,
+    "order": {
+        "consensusTimestamp": "DESC"
+    }
+}
